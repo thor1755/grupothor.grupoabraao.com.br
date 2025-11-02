@@ -1,0 +1,268 @@
+import { useState } from 'react';
+import { Phone, MapPin, Clock, Star, CheckCircle, Wrench, Shield, Users, Award } from 'lucide-react';
+import Header from '@/components/Header';
+import FooterTelhados from '@/components/FooterTelhados';
+import WhatsAppFloat from '@/components/WhatsAppFloat';
+import SEO from '@/components/SEO';
+import JSONLD from '@/components/JSONLD';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+
+const TelhadosEnseada = () => {
+  const handleWhatsAppClick = () => {
+    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de telhado na Enseada em Palhoça.';
+    
+    if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+      window.location.href = whatsappUrl;
+    } else {
+      window.open(whatsappUrl, '_blank');
+    }
+  };
+
+  const handlePhoneClick = () => {
+    window.open('tel:+5548991806902', '_self');
+  };
+
+  const services = [
+    {
+      title: "Telhados Residenciais",
+      description: "Instalação e manutenção de telhados residenciais na Enseada",
+      icon: <Wrench className="h-8 w-8 text-thor-orange" />
+    },
+    {
+      title: "Telhados Comerciais",
+      description: "Telhados para estabelecimentos comerciais na Enseada",
+      icon: <Shield className="h-8 w-8 text-thor-orange" />
+    },
+    {
+      title: "Conserto de Telhados",
+      description: "Reparos e consertos de telhados na Enseada",
+      icon: <Users className="h-8 w-8 text-thor-orange" />
+    },
+    {
+      title: "Manutenção Preventiva",
+      description: "Manutenção preventiva de telhados na Enseada",
+      icon: <Award className="h-8 w-8 text-thor-orange" />
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-white">
+      <SEO
+        title="Empresa de Telhados na Enseada - Palhoça - Grupo Thor"
+        description="Empresa de telhados na Enseada em Palhoça. Telhados residenciais e comerciais, conserto e manutenção. 15 anos de experiência com qualidade garantida."
+        keywords="empresa telhados enseada palhoca, telhado residencial enseada, telhado comercial enseada, conserto telhado enseada, telhados enseada"
+        canonicalUrl="/empresa-de-telhados-na-enseada-palhoca"
+      />
+      <JSONLD />
+
+      
+      <Header />
+
+      {/* Hero Section */}
+      <section className="pt-20 md:pt-32 pb-20 bg-gradient-to-br from-thor-orange/10 to-white font-inter">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-poppins mb-6 leading-tight">
+                <span className="text-thor-orange">Empresa de Telhados</span><br/>
+                <span className="text-gray-600">na Enseada</span>
+              </h1>
+              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
+                <strong>Grupo Thor</strong> - Empresa de telhados na Enseada com 
+                <span className="text-thor-orange font-semibold"> 15 anos de experiência</span>. 
+                Telhados residenciais e comerciais com qualidade garantida.
+              </p>
+              
+              <div className="flex flex-col sm:flex-row gap-4 mb-8">
+                <Button 
+                  onClick={handlePhoneClick}
+                  className="bg-thor-orange hover:bg-thor-orange/90 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                >
+                  <Phone className="mr-2" size={20} />
+                  LIGAR AGORA
+                </Button>
+                <Button 
+                  onClick={handleWhatsAppClick}
+                  className="bg-green-600 hover:bg-green-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                >
+                  <Phone className="mr-2" size={20} />
+                  WhatsApp Orçamento
+                </Button>
+              </div>
+
+              <div className="grid grid-cols-2 gap-4 text-center">
+                <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                  <div className="text-2xl font-bold text-thor-orange">15+</div>
+                  <div className="text-sm">Anos de Experiência</div>
+                </div>
+                <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                  <div className="text-2xl font-bold text-thor-orange">24h</div>
+                  <div className="text-sm">Atendimento</div>
+                </div>
+              </div>
+            </div>
+
+            {/* Image */}
+            <div className="animate-slide-in">
+              <div className="relative">
+                <img 
+                  src="/imagens/telhados/conserto de telhados-melhorado.webp" 
+                  alt="Empresa de telhados do Grupo Thor trabalhando na Enseada"
+                  className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
+                />
+                <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
+                  <div className="text-center">
+                    <p className="text-2xl font-bold text-thor-orange">24h</p>
+                    <p className="text-sm text-gray-600">Atendimento</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-6">
+              Nossos <span className="text-thor-orange">Serviços</span> na Enseada
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Oferecemos serviços completos de telhados na Enseada com qualidade e garantia total.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {services.map((service, index) => (
+              <Card key={index} className="text-center hover:shadow-xl transition-shadow duration-300 border-0 shadow-lg">
+                <CardHeader className="pb-4">
+                  <div className="mx-auto mb-4 p-4 bg-thor-orange/10 rounded-full w-fit">
+                    {service.icon}
+                  </div>
+                  <CardTitle className="text-xl font-bold text-gray-900">
+                    {service.title}
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-gray-600 leading-relaxed">
+                    {service.description}
+                  </p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-6">
+                Sobre o <span className="text-thor-orange">Grupo Thor</span>
+              </h2>
+              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de telhados na Enseada. 
+                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+              </p>
+              
+              <div className="space-y-4 mb-8">
+                <div className="flex items-center gap-3">
+                  <CheckCircle className="h-6 w-6 text-thor-orange" />
+                  <span className="text-gray-700">15 anos de experiência na Enseada</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <CheckCircle className="h-6 w-6 text-thor-orange" />
+                  <span className="text-gray-700">Equipe especializada e qualificada</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <CheckCircle className="h-6 w-6 text-thor-orange" />
+                  <span className="text-gray-700">Garantia total em todos os serviços</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <CheckCircle className="h-6 w-6 text-thor-orange" />
+                  <span className="text-gray-700">Atendimento 24 horas na Enseada</span>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button 
+                  onClick={handleWhatsAppClick}
+                  className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 text-lg font-bold rounded-lg shadow-lg"
+                >
+                  <Phone className="mr-2" size={20} />
+                  WhatsApp
+                </Button>
+                <Button 
+                  onClick={handlePhoneClick}
+                  className="bg-thor-orange hover:bg-thor-orange/90 text-white px-8 py-4 text-lg font-bold rounded-lg shadow-lg"
+                >
+                  <Phone className="mr-2" size={20} />
+                  Ligar Agora
+                </Button>
+              </div>
+            </div>
+
+            {/* Image and Stats */}
+            <div>
+              <div className="relative mb-8">
+                <img 
+                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (5).jpg" 
+                  alt="Equipe de profissionais de telhados do Grupo Thor trabalhando na Enseada"
+                  className="w-full h-[350px] object-cover rounded-2xl shadow-lg"
+                />
+                <div className="absolute inset-0 bg-thor-orange bg-opacity-20 rounded-2xl"></div>
+              </div>
+
+              <div className="grid grid-cols-2 gap-6">
+                <div className="text-center p-6 bg-thor-orange/10 rounded-xl">
+                  <div className="text-3xl font-bold text-thor-orange mb-2">120+</div>
+                  <div className="text-gray-700 font-semibold">Projetos na Enseada</div>
+                </div>
+                <div className="text-center p-6 bg-thor-orange/10 rounded-xl">
+                  <div className="text-3xl font-bold text-thor-orange mb-2">100%</div>
+                  <div className="text-gray-700 font-semibold">Satisfação</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-r from-thor-orange to-thor-orange/90 text-white">
+        <div className="container mx-auto px-4 text-center">
+          <h3 className="text-3xl font-bold mb-4 font-poppins">🏠 PRECISA DE SERVIÇOS DE TELHADO NA ENSEADA?</h3>
+          <p className="text-xl mb-8 opacity-90">
+            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional na Enseada.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button 
+              onClick={handlePhoneClick}
+              className="bg-white text-thor-orange hover:bg-gray-100 px-8 py-4 text-lg font-bold"
+            >
+              <Phone className="mr-2" size={20} />
+              LIGAR AGORA: (47) 99669-2488
+            </Button>
+            <Button 
+              onClick={handleWhatsAppClick}
+              className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
+            >
+              <Phone className="mr-2" size={20} />
+              WHATSAPP ORÇAMENTO
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <FooterTelhados />
+      <WhatsAppFloat />
+    </div>
+  );
+};
+
+export default TelhadosEnseada;
