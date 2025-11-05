@@ -16,10 +16,15 @@ const Header = () => {
     }
   };
 
-  const getWhatsAppMessage = () => {
+    const getWhatsAppMessage = () => {
     const path = location.pathname;
-    const city = 'Palhoça';
-    
+    let city = 'Palhoça';
+
+    // Detecta se é página de São José
+    if (path.includes('sao-jose')) {
+      city = 'São José';
+    }
+
     if (path.includes('eletricista')) {
       if (path.includes('centro')) {
         return `Olá! Quero orçamento de eletricista no Centro de ${city}.`;
@@ -140,9 +145,11 @@ const Header = () => {
       } else {
         return `Olá! Quero orçamento de marido de aluguel em ${city}.`;
       }
-    } else if (path.includes('encanador')) {
-      if (path.includes('centro')) {
-        return `Olá! Quero orçamento de encanador no Centro de ${city}.`;
+        } else if (path.includes('encanador')) {
+      if (path.includes('sao-jose')) {
+        return `Olá! Quero orçamento de serviços de encanador em São José.`;
+      } else if (path.includes('centro')) {
+        return `Olá! Quero orçamento de encanador no Centro de ${city}.`;       
       } else if (path.includes('ponte-do-imaruim')) {
         return `Olá! Quero orçamento de encanador na Ponte do Imaruim, ${city}.`;
       } else if (path.includes('guarda-do-embau')) {

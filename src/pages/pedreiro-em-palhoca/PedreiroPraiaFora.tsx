@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap, Hammer } from 'lucide-react';
+﻿import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap, Hammer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Header from '@/components/Header';
@@ -9,7 +9,7 @@ import JSONLD from '@/components/JSONLD';
 
 const PedreiroPraiaFora = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de pedreiro na Praia de Fora, Palhoça.', '_blank');
+    window.open('https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviços de pedreiro na Praia de Fora, Palhoça.', '_blank');
   };
 
   const handlePhoneClick = () => {
@@ -20,8 +20,8 @@ const PedreiroPraiaFora = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Pedreiro na Praia de Fora - Palhoça | Grupo Thor"
-        description="Pedreiro profissional na Praia de Fora, Palhoça. Atendimento 24h para construção civil, reformas e acabamentos. Orçamento gratuito!"
-        keywords="pedreiro Praia de Fora, pedreiro Palhoça, construção civil Praia de Fora, reformas Palhoça"
+        description="Pedreiro profissional na Praia de Fora, Palhoça. Atendimento 24h para construá§á£o civil, reformas e acabamentos. orçamento gratuito!"
+        keywords="pedreiro Praia de Fora, pedreiro Palhoça, construá§á£o civil Praia de Fora, reformas Palhoça"
       />
       <JSONLD />
 
@@ -37,8 +37,8 @@ const PedreiroPraiaFora = () => {
                 Pedreiro na <span className="text-thor-orange">Praia de Fora</span>
               </h1>
               <p className="text-xl mb-8 leading-relaxed">
-                Serviços de pedreiro profissional na Praia de Fora, Palhoça. 
-                Atendimento 24 horas para construção civil, reformas e acabamentos.
+                serviços de pedreiro profissional na Praia de Fora, Palhoça. 
+                Atendimento 24 horas para construá§á£o civil, reformas e acabamentos.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -47,14 +47,14 @@ const PedreiroPraiaFora = () => {
                   className="bg-thor-orange hover:bg-thor-orange/90 px-8 py-4 text-lg font-bold"
                 >
                   <Phone className="mr-2" size={20} />
-                  LIGAR AGORA: (47) 99669-2488
+                  LIGAR AGORA: (48) 99180-6902
                 </Button>
                 <Button 
                   onClick={handleWhatsAppClick}
                   className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
                 >
                   <MessageCircle className="mr-2" size={20} />
-                  WHATSAPP ORÇAMENTO
+                  WHATSAPP ORá‡AMENTO
                 </Button>
               </div>
 
@@ -99,7 +99,7 @@ const PedreiroPraiaFora = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Serviços de <span className="text-thor-blue">Pedreiro</span> na Praia de Fora
+              serviços de <span className="text-thor-blue">Pedreiro</span> na Praia de Fora
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Atendemos todos os bairros da Praia de Fora com serviços especializados de pedreiro
@@ -111,20 +111,20 @@ const PedreiroPraiaFora = () => {
               <div className="relative">
                 <img 
                   src="/imagens/pedreiro/GrupoThor6.jpg" 
-                  alt="Construção civil na Praia de Fora"
+                  alt="Construá§á£o civil na Praia de Fora"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Construção Civil</h3>
-                <p className="text-gray-600 text-sm">Construções residenciais e comerciais na Praia de Fora</p>
+                <h3 className="text-lg font-semibold mb-2">Construá§á£o Civil</h3>
+                <p className="text-gray-600 text-sm">Construá§áµes residenciais e comerciais na Praia de Fora</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (13).jpg" 
+                  src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (13).jpg" 
                   alt="Reformas na Praia de Fora"
                   className="w-full h-[250px] object-cover"
                 />
@@ -138,7 +138,7 @@ const PedreiroPraiaFora = () => {
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (5).jpg" 
+                  src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (5).jpg" 
                   alt="Acabamentos na Praia de Fora"
                   className="w-full h-[250px] object-cover"
                 />
@@ -161,8 +161,8 @@ const PedreiroPraiaFora = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span> na Praia de Fora
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de pedreiro na Praia de Fora, Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviços de pedreiro na Praia de Fora, Palhoça. 
+                Nossa equipe de profissionais trabalha com dedicaá§á£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -204,7 +204,7 @@ const PedreiroPraiaFora = () => {
 
             <div className="relative">
               <img 
-                src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (6).jpg" 
+                src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (6).jpg" 
                 alt="Pedreiro Grupo Thor na Praia de Fora"
                 className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
               />
@@ -216,9 +216,9 @@ const PedreiroPraiaFora = () => {
       {/* Emergency Section */}
       <section className="py-20 bg-red-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🚨 EMERGÊNCIA EM OBRA NA PRAIA DE FORA?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸš¨ EMERGáŠNCIA EM OBRA NA PRAIA DE FORA?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Problemas estruturais, vazamentos ou qualquer emergência em obra na Praia de Fora? 
+            Problemas estruturais, vazamentos ou qualquer emergáªncia em obra na Praia de Fora? 
             <br className="hidden sm:block" />
             Ligamos e atendemos imediatamente!
           </p>
@@ -228,14 +228,14 @@ const PedreiroPraiaFora = () => {
               className="bg-white text-red-600 hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGUE AGORA: (47) 99669-2488
+              LIGUE AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WHATSAPP EMERGÊNCIA
+              WHATSAPP EMERGáŠNCIA
             </Button>
           </div>
         </div>

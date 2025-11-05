@@ -33,6 +33,15 @@ import EncanadorEnseada from "./pages/encanador-em-palhoca/EncanadorEnseada";
 import EncanadorPachecos from "./pages/encanador-em-palhoca/EncanadorPachecos";
 import EncanadorPagani from "./pages/encanador-em-palhoca/EncanadorPagani";
 import EncanadorPedraBranca from "./pages/encanador-em-palhoca/EncanadorPedraBranca";
+import EncanadorSaoJose from "./pages/encanador-em-sao-jose/Encanador";
+import EncanadorCentroSaoJose from "./pages/encanador-em-sao-jose/EncanadorCentro";
+import EncanadorKobrasol from "./pages/encanador-em-sao-jose/EncanadorKobrasol";
+import EncanadorForquilhinhas from "./pages/encanador-em-sao-jose/EncanadorForquilhinhas";
+import EncanadorBarreiros from "./pages/encanador-em-sao-jose/EncanadorBarreiros";
+import EncanadorRocado from "./pages/encanador-em-sao-jose/EncanadorRocado";
+import EncanadorCampinas from "./pages/encanador-em-sao-jose/EncanadorCampinas";
+import EncanadorPraiaComprida from "./pages/encanador-em-sao-jose/EncanadorPraiaComprida";
+import EncanadorPicadasDoSul from "./pages/encanador-em-sao-jose/EncanadorPicadasDoSul";
 import Eletricista from "./pages/eletricista-em-palhoca/Eletricista";
 import EletricistaCentro from "./pages/eletricista-em-palhoca/EletricistaCentro";
 import EletricistaPonteImaruim from "./pages/eletricista-em-palhoca/EletricistaPonteImaruim";
@@ -129,6 +138,15 @@ const App = () => (
             <Route path="/encanador-no-pachecos-palhoca" element={<EncanadorPachecos />} />
             <Route path="/encanador-no-pagani-palhoca" element={<EncanadorPagani />} />
             <Route path="/encanador-na-pedra-branca-palhoca" element={<EncanadorPedraBranca />} />
+            <Route path="/encanador-em-sao-jose" element={<EncanadorSaoJose />} />
+            <Route path="/encanador-no-centro-de-sao-jose" element={<EncanadorCentroSaoJose />} />
+            <Route path="/encanador-em-kobrasol-sao-jose" element={<EncanadorKobrasol />} />
+            <Route path="/encanador-em-forquilhinhas-sao-jose" element={<EncanadorForquilhinhas />} />
+            <Route path="/encanador-em-barreiros-sao-jose" element={<EncanadorBarreiros />} />
+            <Route path="/encanador-em-roçado-sao-jose" element={<EncanadorRocado />} />
+            <Route path="/encanador-em-campinas-sao-jose" element={<EncanadorCampinas />} />
+            <Route path="/encanador-em-praia-comprida-sao-jose" element={<EncanadorPraiaComprida />} />
+            <Route path="/encanador-em-picadas-do-sul-sao-jose" element={<EncanadorPicadasDoSul />} />
             <Route path="/eletricista-em-palhoca" element={<Eletricista />} />
             <Route path="/eletricista-no-centro-de-palhoca" element={<EletricistaCentro />} />
             <Route path="/eletricista-na-ponte-do-imaruim-palhoca" element={<EletricistaPonteImaruim />} />

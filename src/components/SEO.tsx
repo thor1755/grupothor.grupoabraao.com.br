@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+﻿import { Helmet } from 'react-helmet-async';
 
 interface SEOProps {
   title: string;
@@ -30,11 +30,11 @@ const SEO = ({
     "name": siteName,
     "description": description,
     "url": fullCanonicalUrl,
-    "telephone": "+5547996692488",
+    "telephone": "+5548991806902",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Palhoça",
-      "addressLocality": "Palhoça",
+      "streetAddress": "PalhoÃ§a",
+      "addressLocality": "PalhoÃ§a",
       "addressRegion": "SC",
       "addressCountry": "BR"
     },

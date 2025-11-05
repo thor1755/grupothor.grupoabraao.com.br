@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Phone, MapPin, Clock, Star, CheckCircle, Wrench, Shield, Users, Award } from 'lucide-react';
 import Header from '@/components/Header';
 import FooterEncanador from '@/components/FooterEncanador';
@@ -10,7 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const EncanadorCentro = () => {
   const handleWhatsAppClick = () => {
-    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de encanador no Centro de Palhoça.';
+    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá¡! Quero oré§amento de servié§os de encanador no Centro de Palhoé§a.';
     
     if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
       window.location.href = whatsappUrl;
@@ -26,8 +26,8 @@ const EncanadorCentro = () => {
   return (
     <div className="min-h-screen bg-white">
       <SEO
-        title="Encanador no Centro de Palhoça - Grupo Thor"
-        description="Encanador no Centro de Palhoça. Serviços de encanador residencial e comercial, desentupimento e manutenção hidráulica. 15 anos de experiência com qualidade garantida."
+        title="Encanador no Centro de Palhoé§a - Grupo Thor"
+        description="Encanador no Centro de Palhoé§a. Servié§os de encanador residencial e comercial, desentupimento e manutené§é£o hidré¡ulica. 15 anos de experiéªncia com qualidade garantida."
         keywords="encanador centro palhoca, encanador residencial centro palhoca, encanador comercial centro palhoca, desentupimento centro palhoca, encanador centro"
         canonicalUrl="/encanador-no-centro-de-palhoca"
       />
@@ -43,12 +43,12 @@ const EncanadorCentro = () => {
             <div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-poppins mb-6 leading-tight">
                 <span className="text-thor-orange">Encanador</span><br/>
-                <span className="text-gray-600">no Centro de Palhoça</span>
+                <span className="text-gray-600">no Centro de Palhoé§a</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Encanador no Centro de Palhoça com 
-                <span className="text-thor-orange font-semibold"> 15 anos de experiência</span>. 
-                Serviços de encanador residencial e comercial com qualidade garantida.
+                <strong>Grupo Thor</strong> - Encanador no Centro de Palhoé§a com 
+                <span className="text-thor-orange font-semibold"> 15 anos de experiéªncia</span>. 
+                Servié§os de encanador residencial e comercial com qualidade garantida.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -64,7 +64,7 @@ const EncanadorCentro = () => {
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
                 >
                   <Phone className="mr-2" size={20} />
-                  WhatsApp Orçamento
+                  WhatsApp Oré§amento
                 </Button>
               </div>
 
@@ -86,11 +86,11 @@ const EncanadorCentro = () => {
               <div className="grid grid-cols-2 gap-4 text-center">
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
                   <div className="text-2xl font-bold text-thor-orange">15+</div>
-                  <div className="text-sm">Anos de Experiência</div>
+                  <div className="text-sm">Anos de Experiéªncia</div>
                 </div>
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
                   <div className="text-2xl font-bold text-thor-blue">500+</div>
-                  <div className="text-sm">Serviços Realizados</div>
+                  <div className="text-sm">Servié§os Realizados</div>
                 </div>
               </div>
             </div>
@@ -100,7 +100,7 @@ const EncanadorCentro = () => {
               <div className="relative">
                 <img 
                   src="/imagens/encanador/c69c3910-1e08-4056-aa7b-6b946e0ae14f.png" 
-                  alt="Encanador do Grupo Thor trabalhando no Centro de Palhoça"
+                  alt="Encanador do Grupo Thor trabalhando no Centro de Palhoé§a"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -121,10 +121,10 @@ const EncanadorCentro = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Nossos <span className="text-thor-orange">Serviços</span>
+              Nossos <span className="text-thor-orange">Servié§os</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Soluções completas em hidráulica para residências e empresas no Centro de Palhoça
+              Solué§éµes completas em hidré¡ulica para residéªncias e empresas no Centro de Palhoé§a
             </p>
           </div>
 
@@ -135,13 +135,13 @@ const EncanadorCentro = () => {
                   <Wrench className="text-thor-orange" size={48} />
                 </div>
                 <CardTitle className="text-xl font-semibold">Encanador Residencial</CardTitle>
-                <p className="text-gray-600">Serviços de encanador para residências com materiais de qualidade.</p>
+                <p className="text-gray-600">Servié§os de encanador para residéªncias com materiais de qualidade.</p>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2 mb-6">
                   <li className="flex items-center gap-2">
                     <CheckCircle className="text-green-600" size={16} />
-                    <span className="text-sm text-gray-700">Instalação de torneiras e registros</span>
+                    <span className="text-sm text-gray-700">Instalaé§é£o de torneiras e registros</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle className="text-green-600" size={16} />
@@ -156,7 +156,7 @@ const EncanadorCentro = () => {
                   onClick={handleWhatsAppClick}
                   className="w-full bg-thor-orange hover:bg-thor-orange/90 text-white"
                 >
-                  Solicitar Orçamento
+                  Solicitar Oré§amento
                 </Button>
               </CardContent>
             </Card>
@@ -167,13 +167,13 @@ const EncanadorCentro = () => {
                   <Shield className="text-thor-blue" size={48} />
                 </div>
                 <CardTitle className="text-xl font-semibold">Encanador Predial</CardTitle>
-                <p className="text-gray-600">Serviços de encanador para edifícios comerciais e industriais.</p>
+                <p className="text-gray-600">Servié§os de encanador para edifé­cios comerciais e industriais.</p>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2 mb-6">
                   <li className="flex items-center gap-2">
                     <CheckCircle className="text-green-600" size={16} />
-                    <span className="text-sm text-gray-700">Sistemas hidráulicos complexos</span>
+                    <span className="text-sm text-gray-700">Sistemas hidré¡ulicos complexos</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle className="text-green-600" size={16} />
@@ -181,14 +181,14 @@ const EncanadorCentro = () => {
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle className="text-green-600" size={16} />
-                    <span className="text-sm text-gray-700">Instalações comerciais</span>
+                    <span className="text-sm text-gray-700">Instalaé§éµes comerciais</span>
                   </li>
                 </ul>
                 <Button 
                   onClick={handleWhatsAppClick}
                   className="w-full bg-thor-orange hover:bg-thor-orange/90 text-white"
                 >
-                  Solicitar Orçamento
+                  Solicitar Oré§amento
                 </Button>
               </CardContent>
             </Card>
@@ -199,7 +199,7 @@ const EncanadorCentro = () => {
                   <Award className="text-green-600" size={48} />
                 </div>
                 <CardTitle className="text-xl font-semibold">Desentupimento</CardTitle>
-                <p className="text-gray-600">Serviços de desentupimento com equipamentos modernos.</p>
+                <p className="text-gray-600">Servié§os de desentupimento com equipamentos modernos.</p>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2 mb-6">
@@ -209,7 +209,7 @@ const EncanadorCentro = () => {
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle className="text-green-600" size={16} />
-                    <span className="text-sm text-gray-700">Limpeza de caixas d'água</span>
+                    <span className="text-sm text-gray-700">Limpeza de caixas d'é¡gua</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle className="text-green-600" size={16} />
@@ -220,7 +220,7 @@ const EncanadorCentro = () => {
                   onClick={handleWhatsAppClick}
                   className="w-full bg-thor-orange hover:bg-thor-orange/90 text-white"
                 >
-                  Solicitar Orçamento
+                  Solicitar Oré§amento
                 </Button>
               </CardContent>
             </Card>
@@ -237,14 +237,14 @@ const EncanadorCentro = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span>
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de encanador no Centro de Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> é© uma empresa especializada em servié§os de encanador no Centro de Palhoé§a. 
+                Nossa equipe de profissionais trabalha com dedicaé§é£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600" size={24} />
-                  <span className="text-gray-700 font-semibold">15 anos de experiência no Centro</span>
+                  <span className="text-gray-700 font-semibold">15 anos de experiéªncia no Centro</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Shield className="text-thor-blue" size={24} />
@@ -279,7 +279,7 @@ const EncanadorCentro = () => {
               <div className="relative mb-8">
                 <img 
                   src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png" 
-                  alt="Equipe de encanadores do Grupo Thor trabalhando no Centro de Palhoça"
+                  alt="Equipe de encanadores do Grupo Thor trabalhando no Centro de Palhoé§a"
                   className="w-full h-[350px] object-cover rounded-2xl shadow-lg"
                 />
                 <div className="absolute inset-0 bg-thor-orange bg-opacity-20 rounded-2xl"></div>
@@ -289,11 +289,11 @@ const EncanadorCentro = () => {
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-thor-orange/10 p-4 rounded-lg text-center">
                   <p className="text-2xl font-bold text-thor-orange">15+</p>
-                  <p className="text-sm text-gray-600">Anos de Experiência</p>
+                  <p className="text-sm text-gray-600">Anos de Experiéªncia</p>
                 </div>
                 <div className="bg-thor-blue/10 p-4 rounded-lg text-center">
                   <p className="text-2xl font-bold text-thor-blue">500+</p>
-                  <p className="text-sm text-gray-600">Serviços Realizados</p>
+                  <p className="text-sm text-gray-600">Servié§os Realizados</p>
                 </div>
                 <div className="bg-green-600/10 p-4 rounded-lg text-center">
                   <p className="text-2xl font-bold text-green-600">100%</p>
@@ -312,9 +312,9 @@ const EncanadorCentro = () => {
       {/* CTA Section */}
       <section className="py-20 bg-gradient-to-r from-thor-orange to-thor-orange/90 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🏠 PRECISA DE SERVIÇOS DE ENCANADOR NO CENTRO?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸ  PRECISA DE SERVIé‡OS DE ENCANADOR NO CENTRO?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional no Centro de Palhoça.
+            Entre em contato conosco e receba um oré§amento gratuito. Atendimento ré¡pido e profissional no Centro de Palhoé§a.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
@@ -329,7 +329,7 @@ const EncanadorCentro = () => {
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              WHATSAPP ORÇAMENTO
+              WHATSAPP ORé‡AMENTO
             </Button>
           </div>
         </div>
@@ -342,3 +342,4 @@ const EncanadorCentro = () => {
 };
 
 export default EncanadorCentro;
+

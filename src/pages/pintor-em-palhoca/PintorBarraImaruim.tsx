@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterPintor from '@/components/FooterPintor';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 
 const PintorBarraImaruim = () => {
   const handleWhatsAppClick = () => {
-    const message = encodeURIComponent("Olá! Quero orçamento de pintor na Barra do Imaruim, Palhoça.");
+    const message = encodeURIComponent("Olá¡! Quero orçamento de pintor na Barra do Imaruim, Palhoça.");
     window.open(`https://wa.me/5548991806902?text=${message}`, '_blank');
   };
 
@@ -25,41 +25,41 @@ const PintorBarraImaruim = () => {
       features: [
         "Pintura interna",
         "Pintura externa",
-        "Preparação de superfície",
+        "Preparaá§á£o de superfá­cie",
         "Acabamento profissional"
       ]
     },
     {
       icon: <Building className="text-thor-orange" size={32} />,
       title: "Pintura Comercial",
-      description: "Pintura de estabelecimentos comerciais e prédios.",
+      description: "Pintura de estabelecimentos comerciais e prá©dios.",
       features: [
         "Pintura de fachadas",
         "Pintura interna comercial",
-        "Sinalização",
-        "Manutenção preventiva"
+        "Sinalizaá§á£o",
+        "manutençáo preventiva"
       ]
     },
     {
       icon: <Settings className="text-thor-orange" size={32} />,
-      title: "Reformas e Renovações",
-      description: "Reformas completas com pintura incluída.",
+      title: "Reformas e Renovaá§áµes",
+      description: "Reformas completas com pintura incluá­da.",
       features: [
         "Reformas residenciais",
         "Reformas comerciais",
-        "Renovação de ambientes",
+        "Renovaá§á£o de ambientes",
         "Consultoria em cores"
       ]
     },
     {
       icon: <Home className="text-thor-orange" size={32} />,
-      title: "Manutenção de Pintura",
-      description: "Manutenção e retoque de pinturas existentes.",
+      title: "manutençáo de Pintura",
+      description: "manutençáo e retoque de pinturas existentes.",
       features: [
         "Retoques pontuais",
-        "Manutenção preventiva",
-        "Renovação de áreas",
-        "Limpeza e preparação"
+        "manutençáo preventiva",
+        "Renovaá§á£o de á¡reas",
+        "Limpeza e preparaá§á£o"
       ]
     }
   ];
@@ -68,7 +68,7 @@ const PintorBarraImaruim = () => {
     {
       icon: <Clock className="text-thor-orange" size={24} />,
       title: "Atendimento 24h",
-      description: "Disponibilidade total para emergências"
+      description: "Disponibilidade total para emergáªncias"
     },
     {
       icon: <Shield className="text-thor-orange" size={24} />,
@@ -82,8 +82,8 @@ const PintorBarraImaruim = () => {
     },
     {
       icon: <Users className="text-thor-orange" size={24} />,
-      title: "15 Anos de Experiência",
-      description: "Tradição e confiança em Palhoça"
+      title: "15 Anos de experiência",
+      description: "Tradiá§á£o e confianá§a em Palhoça"
     }
   ];
 
@@ -91,7 +91,7 @@ const PintorBarraImaruim = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Pintor na Barra do Imaruim, Palhoça - Grupo Thor"
-        description="Serviços de pintor na Barra do Imaruim, Palhoça. Pintura residencial e comercial com qualidade profissional. Atendimento 24h com garantia total."
+        description="serviços de pintor na Barra do Imaruim, Palhoça. Pintura residencial e comercial com qualidade profissional. Atendimento 24h com garantia total."
         keywords="pintor Barra do Imaruim Palhoça, pintor Barra do Imaruim, pintura Barra do Imaruim Palhoça, pintura residencial Barra do Imaruim Palhoça, pintura comercial Barra do Imaruim Palhoça"
       />
       <JSONLD />
@@ -107,7 +107,7 @@ const PintorBarraImaruim = () => {
               <span className="text-gray-200">na Barra do Imaruim</span>
             </h1>
             <p className="text-xl mb-8 text-gray-200">
-              Serviços completos de pintura na Barra do Imaruim, Palhoça. 
+              serviços completos de pintura na Barra do Imaruim, Palhoça. 
               Pintura residencial e comercial com qualidade profissional e 15 anos de experiência.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -123,7 +123,7 @@ const PintorBarraImaruim = () => {
                 className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 text-lg font-semibold"
               >
                 <MessageCircle className="mr-2" size={20} />
-                WhatsApp Orçamento
+                WhatsApp orçamento
               </Button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -156,7 +156,7 @@ const PintorBarraImaruim = () => {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Serviços de Pintura na Barra do Imaruim
+              serviços de Pintura na Barra do Imaruim
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Oferecemos serviços completos de pintura na Barra do Imaruim, 
@@ -200,7 +200,7 @@ const PintorBarraImaruim = () => {
               Por que Escolher o Grupo Thor na Barra do Imaruim?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Somos referência em serviços de pintura na Barra do Imaruim, 
+              Somos referáªncia em serviços de pintura na Barra do Imaruim, 
               Palhoça, com qualidade comprovada e atendimento diferenciado.
             </p>
           </div>
@@ -210,9 +210,9 @@ const PintorBarraImaruim = () => {
               <div className="bg-thor-orange text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
                 <Star size={32} />
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">15 Anos de Experiência</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">15 Anos de experiência</h3>
               <p className="text-gray-600">
-                Tradição e confiança em serviços de pintura na Barra do Imaruim
+                Tradiá§á£o e confianá§a em serviços de pintura na Barra do Imaruim
               </p>
             </div>
             
@@ -232,7 +232,7 @@ const PintorBarraImaruim = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Atendimento 24h</h3>
               <p className="text-gray-600">
-                Disponibilidade total para emergências na Barra do Imaruim
+                Disponibilidade total para emergáªncias na Barra do Imaruim
               </p>
             </div>
             
@@ -264,14 +264,14 @@ const PintorBarraImaruim = () => {
               className="bg-thor-orange hover:bg-orange-600 text-white px-8 py-4 text-lg font-semibold"
             >
               <Phone className="mr-2" size={20} />
-              (47) 99669-2488
+              (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 text-lg font-semibold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WhatsApp Orçamento
+              WhatsApp orçamento
             </Button>
           </div>
         </div>

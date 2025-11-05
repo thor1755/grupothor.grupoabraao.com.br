@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap, Hammer } from 'lucide-react';
+﻿import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap, Hammer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Header from '@/components/Header';
@@ -9,7 +9,7 @@ import JSONLD from '@/components/JSONLD';
 
 const PedreiroEnseada = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de pedreiro na Enseada, Palhoça.', '_blank');
+    window.open('https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviços de pedreiro na Enseada, Palhoça.', '_blank');
   };
 
   const handlePhoneClick = () => {
@@ -20,8 +20,8 @@ const PedreiroEnseada = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Pedreiro na Enseada - Palhoça | Grupo Thor"
-        description="Pedreiro profissional na Enseada, Palhoça. Atendimento 24h para construção civil, reformas e acabamentos. Orçamento gratuito!"
-        keywords="pedreiro Enseada, pedreiro Palhoça, construção civil Enseada, reformas Palhoça"
+        description="Pedreiro profissional na Enseada, Palhoça. Atendimento 24h para construá§á£o civil, reformas e acabamentos. orçamento gratuito!"
+        keywords="pedreiro Enseada, pedreiro Palhoça, construá§á£o civil Enseada, reformas Palhoça"
       />
       <JSONLD />
 
@@ -37,8 +37,8 @@ const PedreiroEnseada = () => {
                 Pedreiro na <span className="text-thor-orange">Enseada</span>
               </h1>
               <p className="text-xl mb-8 leading-relaxed">
-                Serviços de pedreiro profissional na Enseada, Palhoça. 
-                Atendimento 24 horas para construção civil, reformas e acabamentos.
+                serviços de pedreiro profissional na Enseada, Palhoça. 
+                Atendimento 24 horas para construá§á£o civil, reformas e acabamentos.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -47,14 +47,14 @@ const PedreiroEnseada = () => {
                   className="bg-thor-orange hover:bg-thor-orange/90 px-8 py-4 text-lg font-bold"
                 >
                   <Phone className="mr-2" size={20} />
-                  LIGAR AGORA: (47) 99669-2488
+                  LIGAR AGORA: (48) 99180-6902
                 </Button>
                 <Button 
                   onClick={handleWhatsAppClick}
                   className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
                 >
                   <MessageCircle className="mr-2" size={20} />
-                  WHATSAPP ORÇAMENTO
+                  WHATSAPP ORá‡AMENTO
                 </Button>
               </div>
 
@@ -99,7 +99,7 @@ const PedreiroEnseada = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Serviços de <span className="text-thor-blue">Pedreiro</span> na Enseada
+              serviços de <span className="text-thor-blue">Pedreiro</span> na Enseada
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Atendemos todos os bairros da Enseada com serviços especializados de pedreiro
@@ -111,13 +111,13 @@ const PedreiroEnseada = () => {
               <div className="relative">
                 <img 
                   src="/imagens/pedreiro/20170503_095829.jpg" 
-                  alt="Construção civil na Enseada"
+                  alt="Construá§á£o civil na Enseada"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Construção Civil</h3>
-                <p className="text-gray-600 text-sm">Construções residenciais e comerciais na Enseada</p>
+                <h3 className="text-lg font-semibold mb-2">Construá§á£o Civil</h3>
+                <p className="text-gray-600 text-sm">Construá§áµes residenciais e comerciais na Enseada</p>
               </CardContent>
             </Card>
 
@@ -161,8 +161,8 @@ const PedreiroEnseada = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span> na Enseada
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de pedreiro na Enseada, Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviços de pedreiro na Enseada, Palhoça. 
+                Nossa equipe de profissionais trabalha com dedicaá§á£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -216,9 +216,9 @@ const PedreiroEnseada = () => {
       {/* Emergency Section */}
       <section className="py-20 bg-red-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🚨 EMERGÊNCIA EM OBRA NA ENSEADA?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸš¨ EMERGáŠNCIA EM OBRA NA ENSEADA?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Problemas estruturais, vazamentos ou qualquer emergência em obra na Enseada? 
+            Problemas estruturais, vazamentos ou qualquer emergáªncia em obra na Enseada? 
             <br className="hidden sm:block" />
             Ligamos e atendemos imediatamente!
           </p>
@@ -228,14 +228,14 @@ const PedreiroEnseada = () => {
               className="bg-white text-red-600 hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGUE AGORA: (47) 99669-2488
+              LIGUE AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WHATSAPP EMERGÊNCIA
+              WHATSAPP EMERGáŠNCIA
             </Button>
           </div>
         </div>

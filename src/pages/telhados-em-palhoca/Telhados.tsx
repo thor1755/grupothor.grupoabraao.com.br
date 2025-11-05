@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterTelhados from '@/components/FooterTelhados';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -30,9 +30,9 @@ const Telhados = () => {
       title: "Telhado Residencial",
       description: "Telhados residenciais com materiais de qualidade e acabamento perfeito para sua casa.",
       features: [
-        "Telhas cerâmicas e metálicas",
+        "Telhas cerâmicas e metélicas",
         "Estrutura de madeira e aço",
-        "Impermeabilização",
+        "Impermeabilizaçáo",
         "Calhas e rufos",
         "Acabamento profissional"
       ]
@@ -42,22 +42,22 @@ const Telhados = () => {
       title: "Telhado Predial",
       description: "Telhados para edifícios comerciais e industriais com alta durabilidade e resistência.",
       features: [
-        "Telhas metálicas industriais",
+        "Telhas metélicas industriais",
         "Estrutura de aço galvanizado",
         "Sistema de drenagem",
         "Isolamento térmico",
-        "Manutenção preventiva"
+        "Manutençáo preventiva"
       ]
     },
     {
       icon: <Award className="text-green-600" size={48} />,
       title: "Conserto de Telhado",
-      description: "Reparos e manutenção de telhados existentes com garantia de qualidade.",
+      description: "Reparos e manutençáo de telhados existentes com garantia de qualidade.",
       features: [
         "Reparo de vazamentos",
         "Troca de telhas danificadas",
-        "Manutenção de calhas",
-        "Correção de estrutura",
+        "Manutençáo de calhas",
+        "Correçáo de estrutura",
         "Garantia do serviço"
       ]
     }
@@ -72,12 +72,12 @@ const Telhados = () => {
     {
       icon: <Shield className="text-green-600" size={32} />,
       title: "Garantia Total",
-      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfação é nossa prioridade."
+      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfaçáo é nossa prioridade."
     },
     {
       icon: <Award className="text-thor-orange" size={32} />,
       title: "15 Anos de Experiência",
-      description: "Tradição e confiança em serviços de telhados em Palhoça."
+      description: "Tradiçáo e confiança em serviços de telhados em Palhoça."
     }
   ];
 
@@ -85,7 +85,7 @@ const Telhados = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Empresa de Telhados em Palhoça - Grupo Thor"
-        description="Empresa de telhados em Palhoça. Telhados residenciais e prediais, conserto e manutenção. 15 anos de experiência com qualidade garantida."
+        description="empresa de telhados em Palhoça. Telhados residenciais e prediais, conserto e manutençáo. 15 anos de experiência com qualidade garantida."
         keywords="empresa telhados palhoca, telhado residencial palhoca, telhado predial palhoca, conserto telhado palhoca, telhados sc"
         canonicalUrl="/empresa-de-telhados-em-palhoca"
       />
@@ -106,7 +106,7 @@ const Telhados = () => {
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Empresa de telhados em Palhoça com 
+                <strong>Grupo Thor</strong> - empresa de telhados em Palhoça com 
                 <span className="text-thor-orange font-semibold"> 15 anos de experiência</span>. 
                 Telhados residenciais e prediais com qualidade garantida.
               </p>
@@ -156,7 +156,7 @@ const Telhados = () => {
               <div className="relative">
                 <img 
                   src="/imagens/telhados/conserto de telhados-melhorado.webp" 
-                  alt="Empresa de telhados do Grupo Thor trabalhando em Palhoça"
+                  alt="empresa de telhados do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -232,7 +232,7 @@ const Telhados = () => {
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de telhados em Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                Nossa equipe de profissionais trabalha com dedicaçáo e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -262,9 +262,9 @@ const Telhados = () => {
 
             {/* Image and Stats */}
             <div>
-              <div className="relative mb-8">
-                <img 
-                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (5).jpg" 
+                            <div className="relative mb-8">
+                <img
+                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (5).jpg"
                   alt="Equipe de profissionais de telhados do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[350px] object-cover rounded-2xl shadow-lg"
                 />
@@ -308,10 +308,10 @@ const Telhados = () => {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <Card className="border-0 shadow-lg overflow-hidden">
+                        <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
-                <img 
-                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (6).jpg" 
+                <img
+                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (6).jpg"
                   alt="Telhado residencial"
                   className="w-full h-[250px] object-cover"
                 />
@@ -322,31 +322,31 @@ const Telhados = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-0 shadow-lg overflow-hidden">
+                        <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
-                <img 
-                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (7).jpg" 
+                <img
+                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (7).jpg"
                   alt="Telhado predial"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold mb-2">Telhado Predial</h3>
-                <p className="text-gray-600 text-sm">Telhado predial com estrutura metálica e alta durabilidade</p>
+                <p className="text-gray-600 text-sm">Telhado predial com estrutura metélica e alta durabilidade</p>
               </CardContent>
             </Card>
 
-            <Card className="border-0 shadow-lg overflow-hidden">
+                        <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
-                <img 
-                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (8).jpg" 
+                <img
+                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (8).jpg"
                   alt="Conserto de telhado"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold mb-2">Conserto de Telhado</h3>
-                <p className="text-gray-600 text-sm">Reparo e manutenção de telhados com qualidade garantida</p>
+                <p className="text-gray-600 text-sm">Reparo e manutençáo de telhados com qualidade garantida</p>
               </CardContent>
             </Card>
           </div>
@@ -358,7 +358,7 @@ const Telhados = () => {
         <div className="container mx-auto px-4 text-center">
           <h3 className="text-3xl font-bold mb-4 font-poppins">🏠 PRECISA DE SERVIÇOS DE TELHADO?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional em Palhoça.
+            Entre em contato conosco e receba um orçamento gratuito. Atendimento répido e profissional em Palhoça.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 

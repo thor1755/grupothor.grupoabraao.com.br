@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterMaridoAluguel from '@/components/FooterMaridoAluguel';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -24,18 +24,18 @@ const MaridoAluguelCentro = () => {
       description: "Reparos diversos em casa, apartamento e escritório com qualidade e rapidez garantidas.",
       features: [
         "Reparos em móveis",
-        "Instalação de prateleiras",
+        "Instalaçáo de prateleiras",
         "Montagem de móveis",
         "Reparos em portas e janelas"
       ]
     },
     {
       icon: <Hammer className="text-thor-orange" size={32} />,
-      title: "Construção e Reforma",
-      description: "Serviços de construção e reforma com profissionais qualificados.",
+      title: "Construçáo e Reforma",
+      description: "Serviços de construçáo e reforma com profissionais qualificados.",
       features: [
         "Pequenas reformas",
-        "Construção de muros",
+        "Construçáo de muros",
         "Reparos em estruturas",
         "Instalações diversas"
       ]
@@ -43,22 +43,22 @@ const MaridoAluguelCentro = () => {
     {
       icon: <Settings className="text-thor-orange" size={32} />,
       title: "Instalações",
-      description: "Instalação de equipamentos e sistemas com garantia total.",
+      description: "Instalaçáo de equipamentos e sistemas com garantia total.",
       features: [
-        "Instalação de equipamentos",
+        "Instalaçáo de equipamentos",
         "Montagem de sistemas",
-        "Configuração de aparelhos",
-        "Instalações elétricas básicas"
+        "Configuraçáo de aparelhos",
+        "Instalações elétricas bésicas"
       ]
     },
     {
       icon: <Home className="text-thor-orange" size={32} />,
-      title: "Manutenção Residencial",
-      description: "Manutenção completa para sua residência com profissionais especializados.",
+      title: "Manutençáo Residencial",
+      description: "Manutençáo completa para sua residência com profissionais especializados.",
       features: [
-        "Manutenção preventiva",
+        "Manutençáo preventiva",
         "Reparos emergenciais",
-        "Manutenção de equipamentos",
+        "Manutençáo de equipamentos",
         "Serviços de limpeza pós-obra"
       ]
     }
@@ -83,7 +83,7 @@ const MaridoAluguelCentro = () => {
     {
       icon: <Users className="text-thor-orange" size={24} />,
       title: "15 Anos de Experiência",
-      description: "Tradição e confiança em Palhoça"
+      description: "Tradiçáo e confiança em Palhoça"
     }
   ];
 
@@ -91,8 +91,8 @@ const MaridoAluguelCentro = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Marido de Aluguel no Centro de Palhoça - Grupo Thor"
-        description="Serviços de marido de aluguel no Centro de Palhoça. Reparos, instalações, construção e manutenção residencial. Atendimento 24h com garantia total."
-        keywords="marido de aluguel Centro Palhoça, reparos Centro Palhoça, instalações Centro Palhoça, manutenção residencial Centro Palhoça, construção Centro Palhoça"
+        description="Serviços de marido de aluguel no Centro de Palhoça. Reparos, instalações, construçáo e manutençáo residencial. Atendimento 24h com garantia total."
+        keywords="marido de aluguel Centro Palhoça, reparos Centro Palhoça, instalações Centro Palhoça, manutençáo residencial Centro Palhoça, construçáo Centro Palhoça"
       />
       <JSONLD />
 
@@ -108,7 +108,7 @@ const MaridoAluguelCentro = () => {
             </h1>
             <p className="text-xl mb-8 text-gray-200">
               Serviços completos de marido de aluguel no Centro de Palhoça. 
-              Reparos, instalações, construção e manutenção residencial com 15 anos de experiência.
+              Reparos, instalações, construçáo e manutençáo residencial com 15 anos de experiência.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Button 
@@ -212,7 +212,7 @@ const MaridoAluguelCentro = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">15 Anos de Experiência</h3>
               <p className="text-gray-600">
-                Tradição e confiança em serviços de marido de aluguel no Centro
+                Tradiçáo e confiança em serviços de marido de aluguel no Centro
               </p>
             </div>
             

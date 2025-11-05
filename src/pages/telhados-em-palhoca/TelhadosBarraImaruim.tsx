@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Phone, MapPin, Clock, Star, CheckCircle, Wrench, Shield, Users, Award } from 'lucide-react';
 import Header from '@/components/Header';
 import FooterTelhados from '@/components/FooterTelhados';
@@ -10,7 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const TelhadosBarraImaruim = () => {
   const handleWhatsAppClick = () => {
-    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de telhado na Barra do Imaruim em Palhoça.';
+    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviços de telhado na Barra do Imaruim em Palhoça.';
     
     if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
       window.location.href = whatsappUrl;
@@ -26,7 +26,7 @@ const TelhadosBarraImaruim = () => {
   const services = [
     {
       title: "Telhados Residenciais",
-      description: "Instalação e manutenção de telhados residenciais na Barra do Imaruim",
+      description: "instalaçáo e manutençáo de telhados residenciais na Barra do Imaruim",
       icon: <Wrench className="h-8 w-8 text-thor-orange" />
     },
     {
@@ -40,8 +40,8 @@ const TelhadosBarraImaruim = () => {
       icon: <Users className="h-8 w-8 text-thor-orange" />
     },
     {
-      title: "Manutenção Preventiva",
-      description: "Manutenção preventiva de telhados na Barra do Imaruim",
+      title: "manutençáo Preventiva",
+      description: "manutençáo preventiva de telhados na Barra do Imaruim",
       icon: <Award className="h-8 w-8 text-thor-orange" />
     }
   ];
@@ -50,7 +50,7 @@ const TelhadosBarraImaruim = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Empresa de Telhados na Barra do Imaruim - Palhoça - Grupo Thor"
-        description="Empresa de telhados na Barra do Imaruim em Palhoça. Telhados residenciais e comerciais, conserto e manutenção. 15 anos de experiência com qualidade garantida."
+        description="empresa de telhados na Barra do Imaruim em Palhoça. Telhados residenciais e comerciais, conserto e manutençáo. 15 anos de experiência com qualidade garantida."
         keywords="empresa telhados barra imaruim palhoca, telhado residencial barra imaruim, telhado comercial barra imaruim, conserto telhado barra imaruim, telhados barra imaruim"
         canonicalUrl="/empresa-de-telhados-na-barra-do-imaruim-palhoca"
       />
@@ -69,7 +69,7 @@ const TelhadosBarraImaruim = () => {
                 <span className="text-gray-600">na Barra do Imaruim</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Empresa de telhados na Barra do Imaruim com 
+                <strong>Grupo Thor</strong> - empresa de telhados na Barra do Imaruim com 
                 <span className="text-thor-orange font-semibold"> 15 anos de experiência</span>. 
                 Telhados residenciais e comerciais com qualidade garantida.
               </p>
@@ -87,14 +87,14 @@ const TelhadosBarraImaruim = () => {
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
                 >
                   <Phone className="mr-2" size={20} />
-                  WhatsApp Orçamento
+                  WhatsApp orçamento
                 </Button>
               </div>
 
               <div className="grid grid-cols-2 gap-4 text-center">
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
                   <div className="text-2xl font-bold text-thor-orange">15+</div>
-                  <div className="text-sm">Anos de Experiência</div>
+                  <div className="text-sm">Anos de experiência</div>
                 </div>
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
                   <div className="text-2xl font-bold text-thor-orange">24h</div>
@@ -108,7 +108,7 @@ const TelhadosBarraImaruim = () => {
               <div className="relative">
                 <img 
                   src="/imagens/telhados/conserto de telhados-melhorado.webp" 
-                  alt="Empresa de telhados do Grupo Thor trabalhando na Barra do Imaruim"
+                  alt="empresa de telhados do Grupo Thor trabalhando na Barra do Imaruim"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -128,7 +128,7 @@ const TelhadosBarraImaruim = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-6">
-              Nossos <span className="text-thor-orange">Serviços</span> na Barra do Imaruim
+              Nossos <span className="text-thor-orange">serviços</span> na Barra do Imaruim
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Oferecemos serviços completos de telhados na Barra do Imaruim com qualidade e garantia total.
@@ -166,8 +166,8 @@ const TelhadosBarraImaruim = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span>
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de telhados na Barra do Imaruim. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviços de telhados na Barra do Imaruim. 
+                Nossa equipe de profissionais trabalha com dedicaá§á£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -225,7 +225,7 @@ const TelhadosBarraImaruim = () => {
                 </div>
                 <div className="text-center p-6 bg-thor-orange/10 rounded-xl">
                   <div className="text-3xl font-bold text-thor-orange mb-2">100%</div>
-                  <div className="text-gray-700 font-semibold">Satisfação</div>
+                  <div className="text-gray-700 font-semibold">Satisfaá§á£o</div>
                 </div>
               </div>
             </div>
@@ -236,9 +236,9 @@ const TelhadosBarraImaruim = () => {
       {/* CTA Section */}
       <section className="py-20 bg-gradient-to-r from-thor-orange to-thor-orange/90 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🏠 PRECISA DE SERVIÇOS DE TELHADO NA BARRA DO IMARUIM?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸ  PRECISA DE SERVIá‡OS DE TELHADO NA BARRA DO IMARUIM?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional na Barra do Imaruim.
+            Entre em contato conosco e receba um orçamento gratuito. Atendimento rá¡pido e profissional na Barra do Imaruim.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
@@ -246,14 +246,14 @@ const TelhadosBarraImaruim = () => {
               className="bg-white text-thor-orange hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGAR AGORA: (47) 99669-2488
+              LIGAR AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              WHATSAPP ORÇAMENTO
+              WHATSAPP ORá‡AMENTO
             </Button>
           </div>
         </div>

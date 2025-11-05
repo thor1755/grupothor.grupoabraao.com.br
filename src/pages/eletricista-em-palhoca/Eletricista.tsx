@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterEletricista from '@/components/FooterEletricista';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -27,23 +27,23 @@ const Eletricista = () => {
   const services = [
     {
       icon: <Zap className="text-thor-orange" size={32} />,
-      title: "Instalação Elétrica",
+      title: "Instalaçáo Elétrica",
       description: "Instalações elétricas residenciais e comerciais completas com segurança e qualidade.",
       features: [
-        "Instalação de quadros elétricos",
-        "Fiação elétrica completa",
+        "Instalaçáo de quadros elétricos",
+        "Fiaçáo elétrica completa",
         "Tomadas e interruptores",
         "Garantia do serviço"
       ]
     },
     {
       icon: <Settings className="text-thor-blue" size={32} />,
-      title: "Manutenção Elétrica",
-      description: "Manutenção preventiva e corretiva para manter sua instalação elétrica sempre funcionando.",
+      title: "Manutençáo Elétrica",
+      description: "Manutençáo preventiva e corretiva para manter sua instalaçáo elétrica sempre funcionando.",
       features: [
-        "Manutenção preventiva",
+        "Manutençáo preventiva",
         "Troca de componentes",
-        "Verificação de segurança",
+        "Verificaçáo de segurança",
         "Garantia do serviço"
       ]
     },
@@ -60,11 +60,11 @@ const Eletricista = () => {
     },
     {
       icon: <Home className="text-purple-600" size={32} />,
-      title: "Instalação Predial",
+      title: "Instalaçáo Predial",
       description: "Instalações elétricas para prédios residenciais e comerciais com projeto completo.",
       features: [
         "Projeto elétrico",
-        "Instalação completa",
+        "Instalaçáo completa",
         "Sistemas de segurança",
         "Garantia do serviço"
       ]
@@ -72,7 +72,7 @@ const Eletricista = () => {
     {
       icon: <Wrench className="text-red-600" size={32} />,
       title: "Reparos Elétricos",
-      description: "Reparos em instalações elétricas existentes com diagnóstico preciso e solução eficaz.",
+      description: "Reparos em instalações elétricas existentes com diagnóstico preciso e soluçáo eficaz.",
       features: [
         "Diagnóstico completo",
         "Reparo de fiações",
@@ -82,8 +82,8 @@ const Eletricista = () => {
     },
     {
       icon: <Award className="text-yellow-600" size={32} />,
-      title: "Instalação de Equipamentos",
-      description: "Instalação de equipamentos elétricos como ar condicionado, chuveiros e eletrodomésticos.",
+      title: "Instalaçáo de Equipamentos",
+      description: "Instalaçáo de equipamentos elétricos como ar condicionado, chuveiros e eletrodomésticos.",
       features: [
         "Ar condicionado",
         "Chuveiros elétricos",
@@ -102,12 +102,12 @@ const Eletricista = () => {
     {
       icon: <Clock className="text-thor-orange" size={32} />,
       title: "Atendimento 24h",
-      description: "Disponibilidade total para emergências elétricas. Nosso time está sempre pronto."
+      description: "Disponibilidade total para emergências elétricas. Nosso time esté sempre pronto."
     },
     {
       icon: <Shield className="text-green-600" size={32} />,
       title: "Garantia Total",
-      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfação é nossa prioridade."
+      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfaçáo é nossa prioridade."
     }
   ];
 
@@ -115,7 +115,7 @@ const Eletricista = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Eletricista em Palhoça - Grupo Thor"
-        description="Eletricista em Palhoça. Serviços de eletricista residencial e predial, instalações elétricas e manutenção. 15 anos de experiência com qualidade garantida."
+        description="Eletricista em Palhoça. Serviços de eletricista residencial e predial, instalações elétricas e manutençáo. 15 anos de experiência com qualidade garantida."
         keywords="eletricista palhoca, eletricista residencial palhoca, eletricista predial palhoca, instalacao eletrica palhoca, eletricista sc"
         canonicalUrl="/eletricista-em-palhoca"
       />
@@ -138,7 +138,7 @@ const Eletricista = () => {
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 <strong>Grupo Thor</strong> - Serviços de eletricista profissional em Palhoça com 
                 <span className="text-thor-orange font-semibold"> atendimento 24 horas</span>. 
-                Instalações elétricas, manutenção e emergências.
+                Instalações elétricas, manutençáo e emergências.
               </p>
 
               {/* Features */}
@@ -260,7 +260,7 @@ const Eletricista = () => {
               Por que escolher o <span className="text-thor-orange">Grupo Thor</span>?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Somos referência em serviços de eletricista em Palhoça há mais de 15 anos
+              Somos referência em serviços de eletricista em Palhoça hé mais de 15 anos
             </p>
           </div>
 
@@ -292,7 +292,7 @@ const Eletricista = () => {
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de eletricista em Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                Nossa equipe de profissionais trabalha com dedicaçáo e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -407,9 +407,9 @@ const Eletricista = () => {
                   ))}
                 </div>
                 <p className="text-gray-600 mb-4 italic">
-                  "Profissionais muito competentes e pontuais. Fizeram a instalação elétrica da minha casa perfeitamente."
+                  "Profissionais muito competentes e pontuais. Fizeram a instalaçáo elétrica da minha casa perfeitamente."
                 </p>
-                <div className="font-semibold text-gray-900">João Santos</div>
+                <div className="font-semibold text-gray-900">Joáo Santos</div>
                 <div className="text-sm text-gray-500">Ponte do Imaruim - Palhoça</div>
               </CardContent>
             </Card>
@@ -465,7 +465,7 @@ const Eletricista = () => {
               <div className="mx-auto mb-6 w-16 h-16 bg-thor-blue rounded-full flex items-center justify-center">
                 <MapPin className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Localização</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Localizaçáo</h3>
               <p className="text-gray-600">Palhoça - SC</p>
             </div>
           </div>

@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterHome from '@/components/FooterHome';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -10,7 +10,7 @@ import { trackWhatsAppClick } from '@/lib/gtm';
 
 const Home = () => {
   const handleWhatsAppClick = () => {
-    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de manutenção em Palhoça.';
+    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviços de manutençáo em Palhoça.';
     trackWhatsAppClick(whatsappUrl, {
       button_type: 'page_cta',
       service_type: 'manutencao',
@@ -28,36 +28,36 @@ const Home = () => {
     {
       icon: <Wrench className="text-thor-orange" size={48} />,
       title: "Encanador",
-      description: "Serviços de encanamento residencial e comercial com qualidade garantida.",
+      description: "serviços de encanamento residencial e comercial com qualidade garantida.",
       features: [
         "Desentupimento de pias e ralos",
         "Reparo de vazamentos",
-        "Instalação de torneiras",
-        "Manutenção de válvulas",
+        "instalaçáo de torneiras",
+        "manutençáo de vá¡lvulas",
         "Atendimento 24h"
       ]
     },
     {
       icon: <Zap className="text-thor-blue" size={48} />,
       title: "Eletricista",
-      description: "Serviços elétricos seguros e profissionais para sua residência ou empresa.",
+      description: "serviços elá©tricos seguros e profissionais para sua residência ou empresa.",
       features: [
-        "Instalações elétricas",
+        "Instalações elá©tricas",
         "Reparo de curto-circuito",
         "Troca de disjuntores",
-        "Instalação de ventiladores",
-        "Emergências 24h"
+        "instalaçáo de ventiladores",
+        "Emergáªncias 24h"
       ]
     },
     {
       icon: <Hammer className="text-green-600" size={48} />,
       title: "Pedreiro",
-      description: "Construção, reformas e reparos com materiais de qualidade.",
+      description: "Construá§á£o, reformas e reparos com materiais de qualidade.",
       features: [
-        "Construção de muros",
+        "Construá§á£o de muros",
         "Reformas residenciais",
         "Reparo de azulejos",
-        "Construção de calçadas",
+        "Construá§á£o de calá§adas",
         "Acabamentos profissionais"
       ]
     },
@@ -68,15 +68,15 @@ const Home = () => {
       features: [
         "Pintura de paredes",
         "Pintura predial",
-        "Preparação de superfícies",
+        "Preparaá§á£o de superfá­cies",
         "Texturas e acabamentos",
-        "Orçamento gratuito"
+        "orçamento gratuito"
       ]
     },
     {
       icon: <HomeIcon className="text-thor-orange" size={48} />,
       title: "Telhados",
-      description: "Instalação, conserto e manutenção de telhados residenciais e prediais.",
+      description: "instalaçáo, conserto e manutençáo de telhados residenciais e prediais.",
       features: [
         "Telhados residenciais",
         "Telhados prediais",
@@ -88,13 +88,13 @@ const Home = () => {
     {
       icon: <Shield className="text-thor-blue" size={48} />,
       title: "Marido de Aluguel",
-      description: "Serviços gerais de manutenção e pequenos reparos.",
+      description: "serviços gerais de manutençáo e pequenos reparos.",
       features: [
-        "Montagem de móveis",
-        "Instalação de prateleiras",
+        "Montagem de má³veis",
+        "instalaçáo de prateleiras",
         "Reparos diversos",
-        "Manutenção preventiva",
-        "Soluções rápidas"
+        "manutençáo preventiva",
+        "Soluá§áµes rá¡pidas"
       ]
     }
   ];
@@ -103,26 +103,26 @@ const Home = () => {
     {
       icon: <Users className="text-thor-blue" size={32} />,
       title: "Profissionais Certificados",
-      description: "Equipe formada por profissionais certificados e com ampla experiência em manutenção."
+      description: "Equipe formada por profissionais certificados e com ampla experiência em manutençáo."
     },
     {
       icon: <Clock className="text-thor-orange" size={32} />,
       title: "Atendimento 24h",
-      description: "Disponibilidade total para emergências. Nosso time está sempre pronto para ajudar."
+      description: "Disponibilidade total para emergáªncias. Nosso time está¡ sempre pronto para ajudar."
     },
     {
       icon: <Shield className="text-green-600" size={32} />,
       title: "Garantia Total",
-      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfação é nossa prioridade."
+      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfaá§á£o á© nossa prioridade."
     }
   ];
 
   return (
     <div className="min-h-screen bg-white">
       <SEO
-        title="Empresa de Manutenção em Palhoça - Grupo Thor"
-        description="Empresa de manutenção em Palhoça. Encanador, eletricista, pedreiro, pintor, telhados e marido de aluguel. 15 anos de experiência com qualidade garantida."
-        keywords="empresa manutenção palhoca, encanador palhoca, eletricista palhoca, pedreiro palhoca, pintor palhoca, telhados palhoca, marido aluguel palhoca"
+        title="empresa de manutençáo em Palhoça - Grupo Thor"
+        description="empresa de manutençáo em Palhoça. Encanador, eletricista, pedreiro, pintor, telhados e marido de aluguel. 15 anos de experiência com qualidade garantida."
+        keywords="empresa manutençáo palhoca, encanador palhoca, eletricista palhoca, pedreiro palhoca, pintor palhoca, telhados palhoca, marido aluguel palhoca"
         canonicalUrl="/"
       />
       <JSONLD />
@@ -135,12 +135,12 @@ const Home = () => {
             {/* Content */}
             <div className="animate-fade-in">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-poppins text-gray-900 mb-6 leading-tight">
-                <span className="text-thor-blue">Empresa de Manutenção</span> em<br/>
+                <span className="text-thor-blue">empresa de manutençáo</span> em<br/>
                 Palhoça
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Empresa de manutenção em Palhoça com 
+                <strong>Grupo Thor</strong> - empresa de manutençáo em Palhoça com 
                 <span className="text-thor-orange font-semibold"> atendimento 24 horas</span>. 
                 Encanador, eletricista, pedreiro, pintor, telhados e marido de aluguel com qualidade garantida.
               </p>
@@ -153,7 +153,7 @@ const Home = () => {
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Orçamento gratuito</span>
+                  <span className="text-gray-700">orçamento gratuito</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600" size={20} />
@@ -188,7 +188,7 @@ const Home = () => {
               <div className="mt-8 bg-red-50 border border-red-200 rounded-lg p-4 flex items-center gap-3">
                 <Clock className="text-red-600" size={24} />
                 <div>
-                  <p className="text-red-800 font-semibold">Emergência?</p>
+                  <p className="text-red-800 font-semibold">Emergáªncia?</p>
                   <p className="text-red-600 text-sm">Atendemos 24 horas, inclusive finais de semana</p>
                 </div>
               </div>
@@ -198,8 +198,8 @@ const Home = () => {
             <div className="animate-slide-in">
               <div className="relative">
                 <img 
-                  src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (5).jpg" 
-                  alt="Empresa de manutenção do Grupo Thor trabalhando em Palhoça"
+                  src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (5).jpg" 
+                  alt="empresa de manutençáo do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -220,16 +220,16 @@ const Home = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Nossos <span className="text-thor-orange">Serviços</span>
+              Nossos <span className="text-thor-orange">serviços</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Soluções completas em manutenção para residências e empresas
+              Soluá§áµes completas em manutençáo para residências e empresas
               </p>
             </div>
             
           <div className="grid lg:grid-cols-3 gap-8">
             {services.map((service, index) => {
-              // Definir imagem específica para cada serviço
+              // Definir imagem especá­fica para cada serviço
               const getServiceImage = (title: string) => {
                 switch (title) {
                   case "Encanador":
@@ -237,15 +237,15 @@ const Home = () => {
                   case "Eletricista":
                     return "/imagens/eletricista/eletricista - GrupoThor3.jpg";
                   case "Pedreiro":
-                    return "/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (6).jpg";
+                    return "/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (6).jpg";
                   case "Pintor":
                     return "/imagens/pintor/empresa-de-pintor.jpg";
                   case "Telhados":
-                    return "/imagens/telhados/Empresa de Telhados - Grupo Thor (5).jpg";
+                    return "/imagens/telhados/empresa de Telhados - Grupo Thor (5).jpg";
                   case "Marido de Aluguel":
                     return "/imagens/marido de aluguel/grupo thor - empresa de marido de aluguel (1).jpg";
                   default:
-                    return "/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (5).jpg";
+                    return "/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (5).jpg";
                 }
               };
 
@@ -278,7 +278,7 @@ const Home = () => {
                       onClick={handleWhatsAppClick}
                       className="w-full bg-thor-orange hover:bg-thor-orange/90 text-white"
                     >
-                      Solicitar Orçamento
+                      Solicitar orçamento
                     </Button>
                 </CardContent>
               </Card>
@@ -297,8 +297,8 @@ const Home = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span>
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de manutenção em Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviços de manutençáo em Palhoça. 
+                Nossa equipe de profissionais trabalha com dedicaá§á£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -318,10 +318,10 @@ const Home = () => {
 
               <div className="bg-thor-orange/10 border border-thor-orange/20 rounded-lg p-4">
                 <p className="text-thor-orange font-semibold text-lg">
-                  📞 (47) 99669-2488 - Orçamento Gratuito
+                  ðŸ“ž (48) 99180-6902 - orçamento Gratuito
                 </p>
                 <p className="text-gray-600 text-sm">
-                  Consulte-nos para serviços de manutenção
+                  Consulte-nos para serviços de manutençáo
                 </p>
               </div>
             </div>
@@ -330,8 +330,8 @@ const Home = () => {
             <div>
               <div className="relative mb-8">
                 <img 
-                  src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (13).jpg" 
-                  alt="Equipe de profissionais de manutenção do Grupo Thor trabalhando em Palhoça"
+                  src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (13).jpg" 
+                  alt="Equipe de profissionais de manutençáo do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[350px] object-cover rounded-2xl shadow-lg"
                 />
                 <div className="absolute inset-0 bg-thor-orange bg-opacity-20 rounded-2xl"></div>
@@ -341,11 +341,11 @@ const Home = () => {
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-thor-orange/10 p-4 rounded-lg text-center">
                   <p className="text-2xl font-bold text-thor-orange">15+</p>
-                  <p className="text-sm text-gray-600">Anos de Experiência</p>
+                  <p className="text-sm text-gray-600">Anos de experiência</p>
                 </div>
                 <div className="bg-thor-blue/10 p-4 rounded-lg text-center">
                   <p className="text-2xl font-bold text-thor-blue">500+</p>
-                  <p className="text-sm text-gray-600">Serviços Realizados</p>
+                  <p className="text-sm text-gray-600">serviços Realizados</p>
                 </div>
                 <div className="bg-green-600/10 p-4 rounded-lg text-center">
                   <p className="text-2xl font-bold text-green-600">100%</p>
@@ -369,7 +369,7 @@ const Home = () => {
               Nossos <span className="text-thor-orange">Trabalhos</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Veja alguns dos nossos projetos de manutenção realizados
+              Veja alguns dos nossos projetos de manutençáo realizados
             </p>
           </div>
 
@@ -377,14 +377,14 @@ const Home = () => {
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (2).jpg" 
-                  alt="Serviços de eletricista"
+                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (2).jpg" 
+                  alt="serviços de eletricista"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Serviços Elétricos</h3>
-                <p className="text-gray-600 text-sm">Instalações e reparos elétricos com segurança e qualidade profissional</p>
+                <h3 className="text-lg font-semibold mb-2">serviços Elá©tricos</h3>
+                <p className="text-gray-600 text-sm">Instalações e reparos elá©tricos com seguraná§a e qualidade profissional</p>
               </CardContent>
             </Card>
 
@@ -392,7 +392,7 @@ const Home = () => {
               <div className="relative">
                 <img 
                   src="/imagens/pintor/empresa-de-pintor3.jpg" 
-                  alt="Serviços de pintura"
+                  alt="serviços de pintura"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
@@ -405,14 +405,14 @@ const Home = () => {
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/telhados/Empresa de Telhados - Grupo Thor (6).jpg" 
-                  alt="Serviços de telhados"
+                  src="/imagens/telhados/empresa de Telhados - Grupo Thor (6).jpg" 
+                  alt="serviços de telhados"
                   className="w-full h-[250px] object-cover"
                 />
             </div>
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold mb-2">Telhados e Coberturas</h3>
-                <p className="text-gray-600 text-sm">Instalação, conserto e manutenção de telhados com materiais de qualidade</p>
+                <p className="text-gray-600 text-sm">instalaçáo, conserto e manutençáo de telhados com materiais de qualidade</p>
               </CardContent>
             </Card>
             </div>
@@ -422,9 +422,9 @@ const Home = () => {
       {/* CTA Section */}
       <section className="py-20 bg-gradient-to-r from-thor-orange to-thor-orange/90 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🏠 PRECISA DE SERVIÇOS DE MANUTENÇÃO?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸ  PRECISA DE SERVIá‡OS DE MANUTENá‡áƒO?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional em Palhoça.
+            Entre em contato conosco e receba um orçamento gratuito. Atendimento rá¡pido e profissional em Palhoça.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
@@ -432,14 +432,14 @@ const Home = () => {
               className="bg-white text-thor-orange hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGAR AGORA: (47) 99669-2488
+              LIGAR AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              WHATSAPP ORÇAMENTO
+              WHATSAPP ORá‡AMENTO
             </Button>
           </div>
         </div>

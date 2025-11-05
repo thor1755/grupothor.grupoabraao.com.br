@@ -51,6 +51,11 @@ const FooterHome = () => {
                 </a>
               </li>
               <li>
+                <a href="/encanador-em-sao-jose" className="text-white hover:text-thor-orange transition-colors">
+                  Encanador em São José
+                </a>
+              </li>
+              <li>
                 <a href="/eletricista-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
                   Eletricista em Palhoça
                 </a>

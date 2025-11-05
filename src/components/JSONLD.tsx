@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+﻿import { Helmet } from 'react-helmet-async';
 
 interface JSONLDProps {
   serviceType?: string;
@@ -18,14 +18,14 @@ const JSONLD = ({ serviceType, serviceArea, pageUrl }: JSONLDProps) => {
     "url": fullUrl,
     "image": "https://grupothor.grupoabraao.com.br/imagens/logo grupo thor.png",
     "logo": "https://grupothor.grupoabraao.com.br/imagens/favicon.png",
-    "telephone": "+55-47-996692488",
+    "telephone": "+55-48-991806902",
     "email": "contato@grupothor.grupoabraao.com.br",
     "priceRange": "$$",
-    "description": "Serviços de manutenção e reformas 24h em Palhoça: encanador, eletricista, pequenos reparos residenciais.",
+    "description": "ServiÃ§os de manutenÃ§Ã£o e reformas 24h em PalhoÃ§a: encanador, eletricista, pequenos reparos residenciais.",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Rua Joao Pessoa n 222",
-      "addressLocality": "Palhoça",
+      "addressLocality": "PalhoÃ§a",
       "addressRegion": "SC",
       "postalCode": "88138-515",
       "addressCountry": "BR"
@@ -37,7 +37,7 @@ const JSONLD = ({ serviceType, serviceArea, pageUrl }: JSONLDProps) => {
     },
     "areaServed": {
       "@type": "City",
-      "name": "Palhoça"
+      "name": "PalhoÃ§a"
     },
     "openingHoursSpecification": [
       {
@@ -48,24 +48,24 @@ const JSONLD = ({ serviceType, serviceArea, pageUrl }: JSONLDProps) => {
       }
     ],
     "sameAs": [
-      "https://wa.me/5547996692488"
+      "https://wa.me/5548991806902"
     ],
-    "serviceType": serviceType || "Manutenção e Reformas",
+    "serviceType": serviceType || "ManutenÃ§Ã£o e Reformas",
     "makesOffer": [
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Encanador em Palhoça",
-          "areaServed": "Palhoça"
+          "name": "Encanador em PalhoÃ§a",
+          "areaServed": "PalhoÃ§a"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Eletricista em Palhoça",
-          "areaServed": "Palhoça"
+          "name": "Eletricista em PalhoÃ§a",
+          "areaServed": "PalhoÃ§a"
         }
       }
     ]
@@ -78,7 +78,7 @@ const JSONLD = ({ serviceType, serviceArea, pageUrl }: JSONLDProps) => {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": serviceType + " em Palhoça",
+        "name": serviceType + " em PalhoÃ§a",
         "areaServed": serviceArea
       }
     });

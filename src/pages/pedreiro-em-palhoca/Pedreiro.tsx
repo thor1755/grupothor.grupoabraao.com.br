@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterPedreiro from '@/components/FooterPedreiro';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -27,7 +27,7 @@ const Pedreiro = () => {
   const services = [
     {
       icon: <Hammer className="text-thor-orange" size={32} />,
-      title: "Construção Civil",
+      title: "Construçáo Civil",
       description: "Construções residenciais e comerciais completas com qualidade e segurança garantidas.",
       features: [
         "Fundações e estruturas",
@@ -39,7 +39,7 @@ const Pedreiro = () => {
     {
       icon: <Home className="text-thor-blue" size={32} />,
       title: "Reformas Residenciais",
-      description: "Reformas de casas e apartamentos com planejamento completo e execução profissional.",
+      description: "Reformas de casas e apartamentos com planejamento completo e execuçáo profissional.",
       features: [
         "Reformas de banheiro",
         "Reformas de cozinha",
@@ -72,7 +72,7 @@ const Pedreiro = () => {
     {
       icon: <Shield className="text-red-600" size={32} />,
       title: "Estruturas",
-      description: "Construção de estruturas, muros, calçadas e obras de alvenaria estrutural.",
+      description: "Construçáo de estruturas, muros, calçadas e obras de alvenaria estrutural.",
       features: [
         "Muros e cercas",
         "Calçadas e passeios",
@@ -83,7 +83,7 @@ const Pedreiro = () => {
     {
       icon: <Award className="text-yellow-600" size={32} />,
       title: "Consultoria",
-      description: "Consultoria técnica para projetos de construção e reforma com orçamento detalhado.",
+      description: "Consultoria técnica para projetos de construçáo e reforma com orçamento detalhado.",
       features: [
         "Projetos personalizados",
         "Orçamentos detalhados",
@@ -97,17 +97,17 @@ const Pedreiro = () => {
     {
       icon: <Users className="text-thor-blue" size={32} />,
       title: "Profissionais Certificados",
-      description: "Equipe formada por pedreiros certificados e com ampla experiência em construção civil."
+      description: "Equipe formada por pedreiros certificados e com ampla experiência em construçáo civil."
     },
     {
       icon: <Shield className="text-green-600" size={32} />,
       title: "Garantia Total",
-      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfação é nossa prioridade."
+      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfaçáo é nossa prioridade."
     },
     {
       icon: <Award className="text-thor-orange" size={32} />,
       title: "15 Anos de Experiência",
-      description: "Tradição e confiança em serviços de pedreiro em Palhoça."
+      description: "Tradiçáo e confiança em serviços de pedreiro em Palhoça."
     }
   ];
 
@@ -115,7 +115,7 @@ const Pedreiro = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Pedreiro em Palhoça - Grupo Thor"
-        description="Pedreiro em Palhoça. Serviços de construção civil, reformas residenciais e comerciais, acabamentos e reparos. 15 anos de experiência com qualidade garantida."
+        description="Pedreiro em Palhoça. Serviços de construçáo civil, reformas residenciais e comerciais, acabamentos e reparos. 15 anos de experiência com qualidade garantida."
         keywords="pedreiro palhoca, pedreiro residencial palhoca, pedreiro comercial palhoca, construcao civil palhoca, reformas palhoca"
         canonicalUrl="/pedreiro-em-palhoca"
       />
@@ -185,7 +185,7 @@ const Pedreiro = () => {
             <div className="animate-slide-in">
               <div className="relative">
                 <img 
-                  src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (13).jpg" 
+                  src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (13).jpg" 
                   alt="Pedreiro do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[500px] object-cover rounded-2xl shadow-2xl"
                 />
@@ -257,7 +257,7 @@ const Pedreiro = () => {
               Por que escolher o <span className="text-thor-orange">Grupo Thor</span>?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Somos referência em serviços de pedreiro em Palhoça há mais de 15 anos
+              Somos referência em serviços de pedreiro em Palhoça hé mais de 15 anos
             </p>
           </div>
 
@@ -289,7 +289,7 @@ const Pedreiro = () => {
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de pedreiro em Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                Nossa equipe de profissionais trabalha com dedicaçáo e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -331,7 +331,7 @@ const Pedreiro = () => {
 
             <div className="relative">
               <img 
-                src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (5).jpg" 
+                src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (5).jpg" 
                 alt="Pedreiro Grupo Thor em Palhoça"
                 className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
               />
@@ -376,7 +376,7 @@ const Pedreiro = () => {
                   ))}
                 </div>
                 <p className="text-gray-600 mb-4 italic">
-                  "Profissionais muito competentes. Fizeram a construção da minha casa perfeitamente."
+                  "Profissionais muito competentes. Fizeram a construçáo da minha casa perfeitamente."
                 </p>
                 <div className="font-semibold text-gray-900">Maria Santos</div>
                 <div className="text-sm text-gray-500">Ponte do Imaruim - Palhoça</div>
@@ -393,7 +393,7 @@ const Pedreiro = () => {
                 <p className="text-gray-600 mb-4 italic">
                   "Equipe muito profissional! Resolveram o problema estrutural com qualidade e rapidez."
                 </p>
-                <div className="font-semibold text-gray-900">João Costa</div>
+                <div className="font-semibold text-gray-900">Joáo Costa</div>
                 <div className="text-sm text-gray-500">Guarda do Embaú - Palhoça</div>
               </CardContent>
             </Card>
@@ -434,7 +434,7 @@ const Pedreiro = () => {
               <div className="mx-auto mb-6 w-16 h-16 bg-thor-blue rounded-full flex items-center justify-center">
                 <MapPin className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Localização</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Localizaçáo</h3>
               <p className="text-gray-600">Palhoça - SC</p>
             </div>
           </div>

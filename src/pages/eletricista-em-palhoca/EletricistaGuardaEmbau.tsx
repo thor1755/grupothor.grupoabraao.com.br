@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
+﻿import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Header from '@/components/Header';
@@ -9,7 +9,7 @@ import JSONLD from '@/components/JSONLD';
 
 const EletricistaGuardaEmbau = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de eletricista na Guarda do Embaú, Palhoça.', '_blank');
+    window.open('https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviços de eletricista na Guarda do Embaáº, Palhoça.', '_blank');
   };
 
   const handlePhoneClick = () => {
@@ -19,9 +19,9 @@ const EletricistaGuardaEmbau = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEO 
-        title="Eletricista na Guarda do Embaú - Palhoça | Grupo Thor"
-        description="Eletricista profissional na Guarda do Embaú, Palhoça. Atendimento 24h para emergências elétricas, instalações e manutenção. Orçamento gratuito!"
-        keywords="eletricista Guarda do Embaú, eletricista Palhoça, instalação elétrica Guarda do Embaú, emergência elétrica Palhoça"
+        title="Eletricista na Guarda do Embaáº - Palhoça | Grupo Thor"
+        description="Eletricista profissional na Guarda do Embaáº, Palhoça. Atendimento 24h para emergáªncias elá©tricas, Instalações e manutençáo. orçamento gratuito!"
+        keywords="eletricista Guarda do Embaáº, eletricista Palhoça, instalaçáo elá©trica Guarda do Embaáº, emergáªncia elá©trica Palhoça"
       />
       <JSONLD />
 
@@ -34,11 +34,11 @@ const EletricistaGuardaEmbau = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="animate-slide-in">
               <h1 className="text-4xl lg:text-5xl font-bold font-poppins mb-6">
-                Eletricista na <span className="text-thor-orange">Guarda do Embaú</span>
+                Eletricista na <span className="text-thor-orange">Guarda do Embaáº</span>
               </h1>
               <p className="text-xl mb-8 leading-relaxed">
-                Serviços de eletricista profissional na Guarda do Embaú, Palhoça. 
-                Atendimento 24 horas para emergências elétricas, instalações e manutenção.
+                serviços de eletricista profissional na Guarda do Embaáº, Palhoça. 
+                Atendimento 24 horas para emergáªncias elá©tricas, Instalações e manutençáo.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -47,14 +47,14 @@ const EletricistaGuardaEmbau = () => {
                   className="bg-thor-orange hover:bg-thor-orange/90 px-8 py-4 text-lg font-bold"
                 >
                   <Phone className="mr-2" size={20} />
-                  LIGAR AGORA: (47) 99669-2488
+                  LIGAR AGORA: (48) 99180-6902
                 </Button>
                 <Button 
                   onClick={handleWhatsAppClick}
                   className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
                 >
                   <MessageCircle className="mr-2" size={20} />
-                  WHATSAPP ORÇAMENTO
+                  WHATSAPP ORá‡AMENTO
                 </Button>
               </div>
 
@@ -79,7 +79,7 @@ const EletricistaGuardaEmbau = () => {
               <div className="relative">
                 <img 
                   src="/imagens/eletricista/eletricista - GrupoThor3.jpg" 
-                  alt="Eletricista do Grupo Thor trabalhando na Guarda do Embaú, Palhoça"
+                  alt="Eletricista do Grupo Thor trabalhando na Guarda do Embaáº, Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -99,10 +99,10 @@ const EletricistaGuardaEmbau = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Serviços de <span className="text-thor-blue">Eletricista</span> na Guarda do Embaú
+              serviços de <span className="text-thor-blue">Eletricista</span> na Guarda do Embaáº
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Atendemos todos os bairros da Guarda do Embaú com serviços especializados de eletricista
+              Atendemos todos os bairros da Guarda do Embaáº com serviços especializados de eletricista
             </p>
           </div>
 
@@ -111,13 +111,13 @@ const EletricistaGuardaEmbau = () => {
               <div className="relative">
                 <img 
                   src="/imagens/eletricista/eletricista - GrupoThor4.jpg" 
-                  alt="Instalação elétrica na Guarda do Embaú"
+                  alt="instalaçáo elá©trica na Guarda do Embaáº"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Instalação Elétrica</h3>
-                <p className="text-gray-600 text-sm">Instalações elétricas completas na Guarda do Embaú</p>
+                <h3 className="text-lg font-semibold mb-2">instalaçáo Elá©trica</h3>
+                <p className="text-gray-600 text-sm">Instalações elá©tricas completas na Guarda do Embaáº</p>
               </CardContent>
             </Card>
 
@@ -125,27 +125,27 @@ const EletricistaGuardaEmbau = () => {
               <div className="relative">
                 <img 
                   src="/imagens/eletricista/eletricista - GrupoThor6.jpg" 
-                  alt="Manutenção elétrica na Guarda do Embaú"
+                  alt="manutençáo elá©trica na Guarda do Embaáº"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Manutenção Elétrica</h3>
-                <p className="text-gray-600 text-sm">Manutenção preventiva e corretiva na Guarda do Embaú</p>
+                <h3 className="text-lg font-semibold mb-2">manutençáo Elá©trica</h3>
+                <p className="text-gray-600 text-sm">manutençáo preventiva e corretiva na Guarda do Embaáº</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (2).jpg" 
-                  alt="Emergências elétricas na Guarda do Embaú"
+                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (2).jpg" 
+                  alt="Emergáªncias elá©tricas na Guarda do Embaáº"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Emergências Elétricas</h3>
-                <p className="text-gray-600 text-sm">Atendimento 24h para emergências na Guarda do Embaú</p>
+                <h3 className="text-lg font-semibold mb-2">Emergáªncias Elá©tricas</h3>
+                <p className="text-gray-600 text-sm">Atendimento 24h para emergáªncias na Guarda do Embaáº</p>
               </CardContent>
             </Card>
           </div>
@@ -158,17 +158,17 @@ const EletricistaGuardaEmbau = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-6">
-                Sobre o <span className="text-thor-orange">Grupo Thor</span> na Guarda do Embaú
+                Sobre o <span className="text-thor-orange">Grupo Thor</span> na Guarda do Embaáº
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de eletricista na Guarda do Embaú, Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviços de eletricista na Guarda do Embaáº, Palhoça. 
+                Nossa equipe de profissionais trabalha com dedicaá§á£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
                 <div className="flex items-center gap-3">
                   <CheckCircle className="h-6 w-6 text-thor-orange" />
-                  <span className="text-gray-700">15 anos de experiência na Guarda do Embaú</span>
+                  <span className="text-gray-700">15 anos de experiência na Guarda do Embaáº</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="h-6 w-6 text-thor-orange" />
@@ -180,7 +180,7 @@ const EletricistaGuardaEmbau = () => {
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="h-6 w-6 text-thor-orange" />
-                  <span className="text-gray-700">Atendimento 24 horas na Guarda do Embaú</span>
+                  <span className="text-gray-700">Atendimento 24 horas na Guarda do Embaáº</span>
                 </div>
               </div>
 
@@ -204,8 +204,8 @@ const EletricistaGuardaEmbau = () => {
 
             <div className="relative">
               <img 
-                src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (3).JPG" 
-                alt="Eletricista Grupo Thor na Guarda do Embaú"
+                src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (3).JPG" 
+                alt="Eletricista Grupo Thor na Guarda do Embaáº"
                 className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
               />
             </div>
@@ -216,9 +216,9 @@ const EletricistaGuardaEmbau = () => {
       {/* Emergency Section */}
       <section className="py-20 bg-red-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🚨 EMERGÊNCIA ELÉTRICA NA GUARDA DO EMBAÚ?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸš¨ EMERGáŠNCIA ELá‰TRICA NA GUARDA DO EMBAáš?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Curto-circuito, falta de energia ou qualquer problema elétrico urgente na Guarda do Embaú? 
+            Curto-circuito, falta de energia ou qualquer problema elá©trico urgente na Guarda do Embaáº? 
             <br className="hidden sm:block" />
             Ligamos e atendemos imediatamente!
           </p>
@@ -228,14 +228,14 @@ const EletricistaGuardaEmbau = () => {
               className="bg-white text-red-600 hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGUE AGORA: (47) 99669-2488
+              LIGUE AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WHATSAPP EMERGÊNCIA
+              WHATSAPP EMERGáŠNCIA
             </Button>
           </div>
         </div>

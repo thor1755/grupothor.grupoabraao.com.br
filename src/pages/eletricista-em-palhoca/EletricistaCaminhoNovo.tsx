@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
+﻿import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Header from '@/components/Header';
@@ -9,7 +9,7 @@ import JSONLD from '@/components/JSONLD';
 
 const EletricistaCaminhoNovo = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de eletricista no Caminho Novo, Palhoça.', '_blank');
+    window.open('https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviços de eletricista no Caminho Novo, Palhoça.', '_blank');
   };
 
   const handlePhoneClick = () => {
@@ -20,8 +20,8 @@ const EletricistaCaminhoNovo = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Eletricista no Caminho Novo - Palhoça | Grupo Thor"
-        description="Eletricista profissional no Caminho Novo, Palhoça. Atendimento 24h para emergências elétricas, instalações e manutenção. Orçamento gratuito!"
-        keywords="eletricista Caminho Novo, eletricista Palhoça, instalação elétrica Caminho Novo, emergência elétrica Palhoça"
+        description="Eletricista profissional no Caminho Novo, Palhoça. Atendimento 24h para emergáªncias elá©tricas, Instalações e manutençáo. orçamento gratuito!"
+        keywords="eletricista Caminho Novo, eletricista Palhoça, instalaçáo elá©trica Caminho Novo, emergáªncia elá©trica Palhoça"
       />
       <JSONLD />
 
@@ -37,8 +37,8 @@ const EletricistaCaminhoNovo = () => {
                 Eletricista no <span className="text-thor-orange">Caminho Novo</span>
               </h1>
               <p className="text-xl mb-8 leading-relaxed">
-                Serviços de eletricista profissional no Caminho Novo, Palhoça. 
-                Atendimento 24 horas para emergências elétricas, instalações e manutenção.
+                serviços de eletricista profissional no Caminho Novo, Palhoça. 
+                Atendimento 24 horas para emergáªncias elá©tricas, Instalações e manutençáo.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -47,14 +47,14 @@ const EletricistaCaminhoNovo = () => {
                   className="bg-thor-orange hover:bg-thor-orange/90 px-8 py-4 text-lg font-bold"
                 >
                   <Phone className="mr-2" size={20} />
-                  LIGAR AGORA: (47) 99669-2488
+                  LIGAR AGORA: (48) 99180-6902
                 </Button>
                 <Button 
                   onClick={handleWhatsAppClick}
                   className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
                 >
                   <MessageCircle className="mr-2" size={20} />
-                  WHATSAPP ORÇAMENTO
+                  WHATSAPP ORá‡AMENTO
                 </Button>
               </div>
 
@@ -78,7 +78,7 @@ const EletricistaCaminhoNovo = () => {
             <div className="animate-slide-in">
               <div className="relative">
                 <img 
-                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (4).JPG" 
+                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (4).JPG" 
                   alt="Eletricista do Grupo Thor trabalhando no Caminho Novo, Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
@@ -99,7 +99,7 @@ const EletricistaCaminhoNovo = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Serviços de <span className="text-thor-blue">Eletricista</span> no Caminho Novo
+              serviços de <span className="text-thor-blue">Eletricista</span> no Caminho Novo
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Atendemos todos os bairros do Caminho Novo com serviços especializados de eletricista
@@ -110,42 +110,42 @@ const EletricistaCaminhoNovo = () => {
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (6).JPG" 
-                  alt="Instalação elétrica no Caminho Novo"
+                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (6).JPG" 
+                  alt="instalaçáo elá©trica no Caminho Novo"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Instalação Elétrica</h3>
-                <p className="text-gray-600 text-sm">Instalações elétricas completas no Caminho Novo</p>
+                <h3 className="text-lg font-semibold mb-2">instalaçáo Elá©trica</h3>
+                <p className="text-gray-600 text-sm">Instalações elá©tricas completas no Caminho Novo</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (7).jpg" 
-                  alt="Manutenção elétrica no Caminho Novo"
+                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (7).jpg" 
+                  alt="manutençáo elá©trica no Caminho Novo"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Manutenção Elétrica</h3>
-                <p className="text-gray-600 text-sm">Manutenção preventiva e corretiva no Caminho Novo</p>
+                <h3 className="text-lg font-semibold mb-2">manutençáo Elá©trica</h3>
+                <p className="text-gray-600 text-sm">manutençáo preventiva e corretiva no Caminho Novo</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (8).jpg" 
-                  alt="Emergências elétricas no Caminho Novo"
+                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (8).jpg" 
+                  alt="Emergáªncias elá©tricas no Caminho Novo"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Emergências Elétricas</h3>
-                <p className="text-gray-600 text-sm">Atendimento 24h para emergências no Caminho Novo</p>
+                <h3 className="text-lg font-semibold mb-2">Emergáªncias Elá©tricas</h3>
+                <p className="text-gray-600 text-sm">Atendimento 24h para emergáªncias no Caminho Novo</p>
               </CardContent>
             </Card>
           </div>
@@ -161,8 +161,8 @@ const EletricistaCaminhoNovo = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span> no Caminho Novo
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de eletricista no Caminho Novo, Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviços de eletricista no Caminho Novo, Palhoça. 
+                Nossa equipe de profissionais trabalha com dedicaá§á£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -204,7 +204,7 @@ const EletricistaCaminhoNovo = () => {
 
             <div className="relative">
               <img 
-                src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (9).jpg" 
+                src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (9).jpg" 
                 alt="Eletricista Grupo Thor no Caminho Novo"
                 className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
               />
@@ -216,9 +216,9 @@ const EletricistaCaminhoNovo = () => {
       {/* Emergency Section */}
       <section className="py-20 bg-red-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🚨 EMERGÊNCIA ELÉTRICA NO CAMINHO NOVO?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸš¨ EMERGáŠNCIA ELá‰TRICA NO CAMINHO NOVO?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Curto-circuito, falta de energia ou qualquer problema elétrico urgente no Caminho Novo? 
+            Curto-circuito, falta de energia ou qualquer problema elá©trico urgente no Caminho Novo? 
             <br className="hidden sm:block" />
             Ligamos e atendemos imediatamente!
           </p>
@@ -228,14 +228,14 @@ const EletricistaCaminhoNovo = () => {
               className="bg-white text-red-600 hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGUE AGORA: (47) 99669-2488
+              LIGUE AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WHATSAPP EMERGÊNCIA
+              WHATSAPP EMERGáŠNCIA
             </Button>
           </div>
         </div>

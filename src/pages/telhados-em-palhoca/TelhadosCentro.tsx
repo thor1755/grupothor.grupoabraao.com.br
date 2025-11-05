@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Phone, MapPin, Clock, Star, CheckCircle, Wrench, Shield, Users, Award } from 'lucide-react';
 import Header from '@/components/Header';
 import FooterTelhados from '@/components/FooterTelhados';
@@ -27,7 +27,7 @@ const TelhadosCentro = () => {
   const services = [
     {
       title: "Telhados Residenciais",
-      description: "Instalação e manutenção de telhados residenciais no Centro de Palhoça",
+      description: "Instalaçáo e manutençáo de telhados residenciais no Centro de Palhoça",
       icon: <Wrench className="h-8 w-8 text-thor-orange" />
     },
     {
@@ -41,8 +41,8 @@ const TelhadosCentro = () => {
       icon: <Users className="h-8 w-8 text-thor-orange" />
     },
     {
-      title: "Manutenção Preventiva",
-      description: "Manutenção preventiva de telhados no Centro",
+      title: "Manutençáo Preventiva",
+      description: "Manutençáo preventiva de telhados no Centro",
       icon: <Award className="h-8 w-8 text-thor-orange" />
     }
   ];
@@ -51,7 +51,7 @@ const TelhadosCentro = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Empresa de Telhados no Centro de Palhoça - Grupo Thor"
-        description="Empresa de telhados no Centro de Palhoça. Telhados residenciais e comerciais, conserto e manutenção. 15 anos de experiência com qualidade garantida."
+        description="empresa de telhados no Centro de Palhoça. Telhados residenciais e comerciais, conserto e manutençáo. 15 anos de experiência com qualidade garantida."
         keywords="empresa telhados centro palhoca, telhado residencial centro palhoca, telhado comercial centro palhoca, conserto telhado centro palhoca, telhados centro"
         canonicalUrl="/empresa-de-telhados-no-centro-de-palhoca"
       />
@@ -70,7 +70,7 @@ const TelhadosCentro = () => {
                 <span className="text-gray-600">no Centro de Palhoça</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Empresa de telhados no Centro de Palhoça com 
+                <strong>Grupo Thor</strong> - empresa de telhados no Centro de Palhoça com 
                 <span className="text-thor-orange font-semibold"> 15 anos de experiência</span>. 
                 Telhados residenciais e comerciais com qualidade garantida.
               </p>
@@ -124,7 +124,7 @@ const TelhadosCentro = () => {
               <div className="relative">
                 <img 
                   src="/imagens/telhados/conserto de telhados-melhorado.webp" 
-                  alt="Empresa de telhados do Grupo Thor trabalhando no Centro de Palhoça"
+                  alt="empresa de telhados do Grupo Thor trabalhando no Centro de Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -183,7 +183,7 @@ const TelhadosCentro = () => {
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de telhados no Centro de Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                Nossa equipe de profissionais trabalha com dedicaçáo e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -308,7 +308,7 @@ const TelhadosCentro = () => {
         <div className="container mx-auto px-4 text-center">
           <h3 className="text-3xl font-bold mb-4 font-poppins">🏠 PRECISA DE SERVIÇOS DE TELHADO NO CENTRO?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional no Centro de Palhoça.
+            Entre em contato conosco e receba um orçamento gratuito. Atendimento répido e profissional no Centro de Palhoça.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 

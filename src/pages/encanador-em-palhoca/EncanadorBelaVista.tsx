@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
+﻿import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Header from '@/components/Header';
@@ -9,7 +9,7 @@ import JSONLD from '@/components/JSONLD';
 
 const EncanadorBelaVista = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de encanador na Bela Vista, Palhoça.', '_blank');
+    window.open('https://wa.me/5548991806902?text=Olá¡Â¡! Quero oré§amento de servié§os de encanador na Bela Vista, Palhoé§a.', '_blank');
   };
 
   const handlePhoneClick = () => {
@@ -19,9 +19,9 @@ const EncanadorBelaVista = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEO 
-        title="Encanador na Bela Vista - Palhoça | Grupo Thor"
-        description="Encanador profissional na Bela Vista, Palhoça. Atendimento 24h para emergências hidráulicas, desentupimentos e reparos. Orçamento gratuito!"
-        keywords="encanador Bela Vista, encanador Palhoça, desentupimento Bela Vista, emergência hidráulica Palhoça"
+        title="Encanador na Bela Vista - Palhoé§a | Grupo Thor"
+        description="Encanador profissional na Bela Vista, Palhoé§a. Atendimento 24h para emergéªncias hidréƒÂ¡ulicas, desentupimentos e reparos. oré§amento gratuito!"
+        keywords="encanador Bela Vista, encanador Palhoé§a, desentupimento Bela Vista, emergéƒÂªncia hidréƒÂ¡ulica Palhoé§a"
       />
       <JSONLD />
 
@@ -37,8 +37,8 @@ const EncanadorBelaVista = () => {
                 Encanador na <span className="text-thor-orange">Bela Vista</span>
               </h1>
               <p className="text-xl mb-8 leading-relaxed">
-                Serviços de encanador profissional na Bela Vista, Palhoça. 
-                Atendimento 24 horas para emergências hidráulicas, desentupimentos e reparos.
+                servié§os de encanador profissional na Bela Vista, Palhoé§a. 
+                Atendimento 24 horas para emergéªncias hidréƒÂ¡ulicas, desentupimentos e reparos.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -47,14 +47,14 @@ const EncanadorBelaVista = () => {
                   className="bg-thor-orange hover:bg-thor-orange/90 px-8 py-4 text-lg font-bold"
                 >
                   <Phone className="mr-2" size={20} />
-                  LIGAR AGORA: (47) 99669-2488
+                  LIGAR AGORA: (48) 99180-6902
                 </Button>
                 <Button 
                   onClick={handleWhatsAppClick}
                   className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
                 >
                   <MessageCircle className="mr-2" size={20} />
-                  WHATSAPP ORÇAMENTO
+                  WHATSAPP ORéƒâ€¡AMENTO
                 </Button>
               </div>
 
@@ -79,7 +79,7 @@ const EncanadorBelaVista = () => {
               <div className="relative">
                 <img 
                   src="/imagens/encanador/c69c3910-1e08-4056-aa7b-6b946e0ae14f.png" 
-                  alt="Encanador do Grupo Thor trabalhando na Bela Vista, Palhoça"
+                  alt="Encanador do Grupo Thor trabalhando na Bela Vista, Palhoé§a"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -99,10 +99,10 @@ const EncanadorBelaVista = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Serviços de <span className="text-thor-blue">Encanador</span> na Bela Vista
+              servié§os de <span className="text-thor-blue">Encanador</span> na Bela Vista
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Atendemos todos os bairros da Bela Vista com serviços especializados de encanador
+              Atendemos todos os bairros da Bela Vista com servié§os especializados de encanador
             </p>
           </div>
 
@@ -131,7 +131,7 @@ const EncanadorBelaVista = () => {
               </div>
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold mb-2">Reparo de Vazamento</h3>
-                <p className="text-gray-600 text-sm">Reparo e manutenção de vazamentos na Bela Vista com qualidade</p>
+                <p className="text-gray-600 text-sm">Reparo e manutenéƒÂ§éƒÂ£o de vazamentos na Bela Vista com qualidade</p>
               </CardContent>
             </Card>
 
@@ -139,13 +139,13 @@ const EncanadorBelaVista = () => {
               <div className="relative">
                 <img 
                   src="/imagens/encanador/4f53e09e-b181-4ab3-b37e-b178bb36d6a7.png" 
-                  alt="Instalação hidráulica na Bela Vista"
+                  alt="InstalaéƒÂ§éƒÂ£o hidréƒÂ¡ulica na Bela Vista"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Instalação Hidráulica</h3>
-                <p className="text-gray-600 text-sm">Instalações hidráulicas completas na Bela Vista</p>
+                <h3 className="text-lg font-semibold mb-2">InstalaéƒÂ§éƒÂ£o HidréƒÂ¡ulica</h3>
+                <p className="text-gray-600 text-sm">instalaé§éµes hidréƒÂ¡ulicas completas na Bela Vista</p>
               </CardContent>
             </Card>
           </div>
@@ -161,14 +161,14 @@ const EncanadorBelaVista = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span> na Bela Vista
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de encanador na Bela Vista, Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> éƒÂ© uma empresa especializada em servié§os de encanador na Bela Vista, Palhoé§a. 
+                Nossa equipe de profissionais trabalha com dedicaéƒÂ§éƒÂ£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
                 <div className="flex items-center gap-3">
                   <CheckCircle className="h-6 w-6 text-thor-orange" />
-                  <span className="text-gray-700">15 anos de experiência na Bela Vista</span>
+                  <span className="text-gray-700">15 anos de experiéƒÂªncia na Bela Vista</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="h-6 w-6 text-thor-orange" />
@@ -176,7 +176,7 @@ const EncanadorBelaVista = () => {
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="h-6 w-6 text-thor-orange" />
-                  <span className="text-gray-700">Garantia total em todos os serviços</span>
+                  <span className="text-gray-700">Garantia total em todos os servié§os</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="h-6 w-6 text-thor-orange" />
@@ -216,9 +216,9 @@ const EncanadorBelaVista = () => {
       {/* Emergency Section */}
       <section className="py-20 bg-red-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🚨 EMERGÊNCIA HIDRÁULICA NA BELA VISTA?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">é°Å¸Å¡Â¨ EMERGéƒÅ NCIA HIDRéƒÂULICA NA BELA VISTA?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Vazamentos, entupimentos graves ou qualquer problema hidráulico urgente na Bela Vista? 
+            Vazamentos, entupimentos graves ou qualquer problema hidréƒÂ¡ulico urgente na Bela Vista? 
             <br className="hidden sm:block" />
             Ligamos e atendemos imediatamente!
           </p>
@@ -228,14 +228,14 @@ const EncanadorBelaVista = () => {
               className="bg-white text-red-600 hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGUE AGORA: (47) 99669-2488
+              LIGUE AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WHATSAPP EMERGÊNCIA
+              WHATSAPP EMERGéƒÅ NCIA
             </Button>
           </div>
         </div>
@@ -248,3 +248,4 @@ const EncanadorBelaVista = () => {
 };
 
 export default EncanadorBelaVista;
+

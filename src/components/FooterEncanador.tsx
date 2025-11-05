@@ -4,9 +4,13 @@ import { useLocation } from 'react-router-dom';
 const FooterEncanador = () => {
   const location = useLocation();
   const isPalhoca = location.pathname.includes('palhoca');
-  const city = 'Palhoça';
+  const isSaoJose = location.pathname.includes('sao-jose');
+  const city = isSaoJose ? 'São José' : 'Palhoça';
   const handleWhatsAppClick = () => {
-    window.open(`https://wa.me/5548991806902?text=${encodeURIComponent(`Olá! Quero orçamento de serviços de encanador em ${city}.`)}`, '_blank');
+    const message = isSaoJose 
+      ? 'Olá! Quero orçamento de serviços de encanador em São José.'
+      : `Olá! Quero orçamento de serviços de encanador em ${city}.`;
+    window.open(`https://wa.me/5548991806902?text=${encodeURIComponent(message)}`, '_blank');               
   };
 
   const handlePhoneClick = () => {
@@ -38,95 +42,152 @@ const FooterEncanador = () => {
             </div>
           </div>
 
-          {/* Sitelinks Coluna 1 */}
+                    {/* Sitelinks Coluna 1 */}
           <div>
             <h3 className="text-sm font-semibold mb-3 text-white">Encanador por Bairro</h3>
-            <ul className="space-y-1">
-              <li>
-                <a href="/encanador-em-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Encanador em Palhoça
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-no-centro-de-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Centro
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-na-ponte-do-imaruim-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Ponte do Imaruim
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-na-guarda-do-embau-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Guarda do Embaú
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-no-caminho-novo-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Caminho Novo
-                </a>
-              </li>
-            </ul>
+            {isSaoJose ? (
+              <ul className="space-y-1">
+                <li>
+                  <a href="/encanador-em-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Encanador em São José
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-no-centro-de-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Centro
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-em-kobrasol-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Kobrasol
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-em-forquilhinhas-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Forquilhinhas
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-em-barreiros-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Barreiros
+                  </a>
+                </li>
+              </ul>
+            ) : (
+              <ul className="space-y-1">
+                <li>
+                  <a href="/encanador-em-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Encanador em Palhoça
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-no-centro-de-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Centro
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-na-ponte-do-imaruim-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Ponte do Imaruim
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-na-guarda-do-embau-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Guarda do Embaú
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-no-caminho-novo-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Caminho Novo
+                  </a>
+                </li>
+              </ul>
+            )}
           </div>
 
           {/* Sitelinks Coluna 2 */}
           <div>
             <h3 className="text-sm font-semibold mb-3 text-white">&nbsp;</h3>
-            <ul className="space-y-1">
-              <li>
-                <a href="/encanador-na-barra-do-imaruim-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Barra do Imaruim
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-no-pachecos-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pachecos
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-na-enseada-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Enseada
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-no-pagani-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pagani
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-na-pedra-branca-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pedra Branca
-                </a>
-              </li>
-            </ul>
+            {isSaoJose ? (
+              <ul className="space-y-1">
+                <li>
+                  <a href="/encanador-em-roçado-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Roçado
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-em-campinas-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Campinas
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-em-praia-comprida-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Praia Comprida
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-em-picadas-do-sul-sao-jose" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Picadas do Sul
+                  </a>
+                </li>
+              </ul>
+            ) : (
+              <ul className="space-y-1">
+                <li>
+                  <a href="/encanador-na-barra-do-imaruim-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Barra do Imaruim
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-no-pachecos-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Pachecos
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-na-enseada-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Enseada
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-no-pagani-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Pagani
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-na-pedra-branca-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Pedra Branca
+                  </a>
+                </li>
+              </ul>
+            )}
           </div>
 
           {/* Sitelinks Coluna 3 */}
           <div>
             <h3 className="text-sm font-semibold mb-3 text-white">&nbsp;</h3>
-            <ul className="space-y-1">
-              <li>
-                <a href="/encanador-na-praia-de-fora-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Praia de Fora
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-no-pontal-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pontal
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-na-bela-vista-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Bela Vista
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-na-pinheira-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pinheira
-                </a>
-              </li>
-            </ul>
+            {!isSaoJose && (
+              <ul className="space-y-1">
+                <li>
+                  <a href="/encanador-na-praia-de-fora-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Praia de Fora
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-no-pontal-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Pontal
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-na-bela-vista-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Bela Vista
+                  </a>
+                </li>
+                <li>
+                  <a href="/encanador-na-pinheira-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
+                    Pinheira
+                  </a>
+                </li>
+              </ul>
+            )}
           </div>
         </div>
 

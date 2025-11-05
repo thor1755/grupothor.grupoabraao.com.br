@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterMaridoAluguel from '@/components/FooterMaridoAluguel';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -31,18 +31,18 @@ const MaridoAluguel = () => {
       description: "Reparos diversos em casa, apartamento e escritório com qualidade e rapidez garantidas.",
       features: [
         "Reparos em móveis",
-        "Instalação de prateleiras",
+        "Instalaçáo de prateleiras",
         "Montagem de móveis",
         "Garantia do serviço"
       ]
     },
     {
       icon: <Wrench className="text-thor-blue" size={32} />,
-      title: "Manutenção Preventiva",
-      description: "Manutenção preventiva para evitar problemas futuros e manter tudo funcionando perfeitamente.",
+      title: "Manutençáo Preventiva",
+      description: "Manutençáo preventiva para evitar problemas futuros e manter tudo funcionando perfeitamente.",
       features: [
-        "Verificação de equipamentos",
-        "Lubrificação de portas",
+        "Verificaçáo de equipamentos",
+        "Lubrificaçáo de portas",
         "Ajustes preventivos",
         "Garantia do serviço"
       ]
@@ -50,18 +50,18 @@ const MaridoAluguel = () => {
     {
       icon: <Settings className="text-green-600" size={32} />,
       title: "Instalações",
-      description: "Instalação de equipamentos, eletrodomésticos e acessórios com segurança e qualidade.",
+      description: "Instalaçáo de equipamentos, eletrodomésticos e acessórios com segurança e qualidade.",
       features: [
-        "Instalação de TV",
+        "Instalaçáo de TV",
         "Montagem de equipamentos",
-        "Instalação de cortinas",
+        "Instalaçáo de cortinas",
         "Garantia do serviço"
       ]
     },
     {
       icon: <Hammer className="text-purple-600" size={32} />,
       title: "Pequenos Reparos",
-      description: "Reparos rápidos e eficientes para resolver problemas do dia a dia com praticidade.",
+      description: "Reparos répidos e eficientes para resolver problemas do dia a dia com praticidade.",
       features: [
         "Reparos em portas",
         "Ajustes em janelas",
@@ -72,18 +72,18 @@ const MaridoAluguel = () => {
     {
       icon: <Shield className="text-red-600" size={32} />,
       title: "Reparos Urgentes",
-      description: "Reparos rápidos e eficientes para resolver problemas com agilidade e qualidade.",
+      description: "Reparos répidos e eficientes para resolver problemas com agilidade e qualidade.",
       features: [
-        "Resposta rápida",
+        "Resposta répida",
         "Soluções eficazes",
-        "Atendimento ágil",
+        "Atendimento égil",
         "Garantia do serviço"
       ]
     },
     {
       icon: <Award className="text-yellow-600" size={32} />,
       title: "Consultoria",
-      description: "Consultoria técnica para projetos de melhoria e organização do seu espaço.",
+      description: "Consultoria técnica para projetos de melhoria e organizaçáo do seu espaço.",
       features: [
         "Projetos personalizados",
         "Orçamentos detalhados",
@@ -102,12 +102,12 @@ const MaridoAluguel = () => {
     {
       icon: <Shield className="text-green-600" size={32} />,
       title: "Garantia Total",
-      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfação é nossa prioridade."
+      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfaçáo é nossa prioridade."
     },
     {
       icon: <Award className="text-thor-orange" size={32} />,
       title: "15 Anos de Experiência",
-      description: "Tradição e confiança em serviços de marido de aluguel em Palhoça."
+      description: "Tradiçáo e confiança em serviços de marido de aluguel em Palhoça."
     }
   ];
 
@@ -115,8 +115,8 @@ const MaridoAluguel = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Marido de Aluguel em Palhoça - Grupo Thor"
-        description="Marido de aluguel em Palhoça. Serviços de reparos gerais, manutenção preventiva e instalações. 15 anos de experiência com qualidade garantida."
-        keywords="marido de aluguel palhoca, reparos gerais palhoca, manutenção preventiva palhoca, instalações palhoca"
+        description="Marido de aluguel em Palhoça. Serviços de reparos gerais, manutençáo preventiva e instalações. 15 anos de experiência com qualidade garantida."
+        keywords="marido de aluguel palhoca, reparos gerais palhoca, manutençáo preventiva palhoca, instalações palhoca"
         canonicalUrl="/marido-de-aluguel-em-palhoca"
       />
       <JSONLD />
@@ -138,7 +138,7 @@ const MaridoAluguel = () => {
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 <strong>Grupo Thor</strong> - Serviços de marido de aluguel profissional em Palhoça com 
                 <span className="text-thor-orange font-semibold"> 15 anos de experiência</span>. 
-                Reparos gerais, manutenção preventiva e instalações.
+                Reparos gerais, manutençáo preventiva e instalações.
               </p>
 
               {/* Features */}
@@ -257,7 +257,7 @@ const MaridoAluguel = () => {
               Por que escolher o <span className="text-thor-orange">Grupo Thor</span>?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Somos referência em serviços de marido de aluguel em Palhoça há mais de 15 anos
+              Somos referência em serviços de marido de aluguel em Palhoça hé mais de 15 anos
             </p>
           </div>
 
@@ -289,7 +289,7 @@ const MaridoAluguel = () => {
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de marido de aluguel em Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                Nossa equipe de profissionais trabalha com dedicaçáo e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -376,7 +376,7 @@ const MaridoAluguel = () => {
                   ))}
                 </div>
                 <p className="text-gray-600 mb-4 italic">
-                  "Profissionais muito competentes. Fizeram a manutenção preventiva da minha casa perfeitamente."
+                  "Profissionais muito competentes. Fizeram a manutençáo preventiva da minha casa perfeitamente."
                 </p>
                 <div className="font-semibold text-gray-900">Maria Santos</div>
                 <div className="text-sm text-gray-500">Ponte do Imaruim - Palhoça</div>
@@ -393,7 +393,7 @@ const MaridoAluguel = () => {
                 <p className="text-gray-600 mb-4 italic">
                   "Equipe muito profissional! Resolveram todos os problemas da minha casa com rapidez e qualidade."
                 </p>
-                <div className="font-semibold text-gray-900">João Costa</div>
+                <div className="font-semibold text-gray-900">Joáo Costa</div>
                 <div className="text-sm text-gray-500">Guarda do Embaú - Palhoça</div>
               </CardContent>
             </Card>
@@ -434,7 +434,7 @@ const MaridoAluguel = () => {
               <div className="mx-auto mb-6 w-16 h-16 bg-thor-blue rounded-full flex items-center justify-center">
                 <MapPin className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Localização</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Localizaçáo</h3>
               <p className="text-gray-600">Palhoça - SC</p>
             </div>
           </div>

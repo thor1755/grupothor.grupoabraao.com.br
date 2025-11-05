@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterPintor from '@/components/FooterPintor';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -32,7 +32,7 @@ const Pintor = () => {
       features: [
         "Pintura interna",
         "Pintura externa",
-        "Preparação de superfície",
+        "Preparaçáo de superfície",
         "Acabamento profissional"
       ]
     },
@@ -43,8 +43,8 @@ const Pintor = () => {
       features: [
         "Pintura de fachadas",
         "Pintura interna comercial",
-        "Sinalização",
-        "Manutenção preventiva"
+        "Sinalizaçáo",
+        "Manutençáo preventiva"
       ]
     },
     {
@@ -54,19 +54,19 @@ const Pintor = () => {
       features: [
         "Reformas residenciais",
         "Reformas comerciais",
-        "Renovação de ambientes",
+        "Renovaçáo de ambientes",
         "Consultoria em cores"
       ]
     },
     {
       icon: <Home className="text-thor-orange" size={32} />,
-      title: "Manutenção de Pintura",
-      description: "Manutenção e retoque de pinturas existentes.",
+      title: "Manutençáo de Pintura",
+      description: "Manutençáo e retoque de pinturas existentes.",
       features: [
         "Retoques pontuais",
-        "Manutenção preventiva",
-        "Renovação de áreas",
-        "Limpeza e preparação"
+        "Manutençáo preventiva",
+        "Renovaçáo de éreas",
+        "Limpeza e preparaçáo"
       ]
     }
   ];
@@ -85,7 +85,7 @@ const Pintor = () => {
     {
       icon: <Users className="text-thor-orange" size={24} />,
       title: "15 Anos de Experiência",
-      description: "Tradição e confiança em Palhoça"
+      description: "Tradiçáo e confiança em Palhoça"
     }
   ];
 
@@ -243,7 +243,7 @@ const Pintor = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">15 Anos de Experiência</h3>
               <p className="text-gray-600">
-                Tradição e confiança em serviços de pintura em Palhoça
+                Tradiçáo e confiança em serviços de pintura em Palhoça
               </p>
             </div>
             
@@ -271,7 +271,7 @@ const Pintor = () => {
               <div className="bg-thor-orange text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
                 <Users size={32} />
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Qualidade Garantida</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">qualidade Garantida</h3>
               <p className="text-gray-600">
                 Compromisso com excelência em cada projeto
               </p>

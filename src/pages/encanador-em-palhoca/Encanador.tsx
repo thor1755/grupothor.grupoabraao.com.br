@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import { trackWhatsAppClick } from '@/lib/gtm';
 import FooterEncanador from '@/components/FooterEncanador';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
@@ -10,7 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 
 const Encanador = () => {
   const handleWhatsAppClick = () => {
-    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de encanador em Palhoça.';
+    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviá§os de encanador em Palhoça.';
     trackWhatsAppClick(whatsappUrl, {
       button_type: 'page_cta',
       service_type: 'encanador',
@@ -30,35 +30,35 @@ const Encanador = () => {
       title: "Encanador Residencial",
       description: "Serviços de encanador para residências com materiais de qualidade e acabamento perfeito.",
       features: [
-        "Instalação de torneiras e registros",
+        "Instalaá§á£o de torneiras e registros",
         "Reparo de vazamentos",
         "Desentupimento de pias e ralos",
-        "Instalação de chuveiros",
-        "Manutenção de válvulas"
+        "Instalaá§á£o de chuveiros",
+        "Manutenção de vá¡lvulas"
       ]
     },
     {
       icon: <Shield className="text-thor-blue" size={48} />,
       title: "Encanador Predial",
-      description: "Serviços de encanador para edifícios comerciais e industriais com alta durabilidade.",
+      description: "Serviços de encanador para edifá­cios comerciais e industriais com alta durabilidade.",
       features: [
-        "Sistemas hidráulicos complexos",
+        "Sistemas hidrá¡ulicos complexos",
         "Bombas e pressurizadores",
         "Sistemas de drenagem",
-        "Instalações comerciais",
+        "Instalaá§áµes comerciais",
         "Manutenção preventiva"
       ]
     },
     {
       icon: <Award className="text-green-600" size={48} />,
       title: "Desentupimento",
-      description: "Serviços de desentupimento com equipamentos modernos e técnicas eficazes.",
+      description: "Serviços de desentupimento com equipamentos modernos e tá©cnicas eficazes.",
       features: [
         "Desentupimento de esgotos",
-        "Limpeza de caixas d'água",
-        "Desobstrução de ralos",
+        "Limpeza de caixas d'á¡gua",
+        "Desobstruá§á£o de ralos",
         "Hidrojateamento",
-        "Garantia do serviço"
+        "Garantia do serviá§o"
       ]
     }
   ];
@@ -67,17 +67,17 @@ const Encanador = () => {
     {
       icon: <Users className="text-thor-blue" size={32} />,
       title: "Profissionais Certificados",
-      description: "Equipe formada por encanadores certificados e com ampla experiência em hidráulica."
+      description: "Equipe formada por encanadores certificados e com ampla experiência em hidrá¡ulica."
     },
     {
       icon: <Clock className="text-thor-orange" size={32} />,
       title: "Atendimento 24h",
-      description: "Disponibilidade total para emergências hidráulicas. Nosso time está sempre pronto."
+      description: "Disponibilidade total para emergências hidrá¡ulicas. Nosso time está¡ sempre pronto."
     },
     {
       icon: <Shield className="text-green-600" size={32} />,
       title: "Garantia Total",
-      description: "Todos os nossos serviços possuem garantia de qualidade. Sua satisfação é nossa prioridade."
+      description: "Todos os nossos serviá§os possuem garantia de qualidade. Sua satisfação á© nossa prioridade."
     }
   ];
 
@@ -85,8 +85,8 @@ const Encanador = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Encanador em Palhoça - Grupo Thor"
-        description="Encanador em Palhoça. Serviços de encanador residencial e predial, desentupimento e manutenção hidráulica. 15 anos de experiência com qualidade garantida."
-        keywords="encanador palhoca, encanador residencial palhoca, encanador predial palhoca, desentupimento palhoca, encanador sc"
+        description="Encanador em Palhoça. Serviços de encanador residencial e predial, desentupimento e manutená§á£o hidrá¡ulica. 15 anos de experiência com qualidade garantida."
+        keywords="encanador sao jose, encanador residencial sao jose, encanador predial sao jose, desentupimento sao jose, encanador sc"
         canonicalUrl="/encanador-em-palhoca"
       />
       <JSONLD />
@@ -106,9 +106,9 @@ const Encanador = () => {
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Serviços de encanamento profissional com 
-                <span className="text-thor-orange font-semibold"> atendimento 24 horas</span>. 
-                Desentupimentos, consertos de vazamentos e instalações hidráulicas.
+                <strong>Grupo Thor</strong> - Serviços de encanamento profissional com
+                <span className="text-thor-orange font-semibold"> atendimento 24 horas</span>.
+                Desentupimentos, consertos de vazamentos e instalações hidrá¡ulicas.
               </p>
 
               {/* Features */}
@@ -123,7 +123,7 @@ const Encanador = () => {
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Garantia nos serviços</span>
+                  <span className="text-gray-700">Garantia nos serviá§os</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600" size={20} />
@@ -133,14 +133,14 @@ const Encanador = () => {
 
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button 
+                <Button
                   onClick={handleWhatsAppClick}
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
                 >
                   <Phone className="mr-2" size={20} />
                   Chamar no WhatsApp
                 </Button>
-                <Button 
+                <Button
                   onClick={handlePhoneClick}
                   variant="outline"
                   className="border-2 border-thor-blue text-thor-blue hover:bg-thor-blue hover:text-white px-8 py-6 text-lg font-semibold rounded-full transition-all duration-300"
@@ -163,8 +163,8 @@ const Encanador = () => {
             {/* Image */}
             <div className="animate-slide-in">
               <div className="relative">
-                <img 
-                  src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png" 
+                <img
+                  src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png"
                   alt="Encanador profissional do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
@@ -195,7 +195,7 @@ const Encanador = () => {
               Serviços de <span className="text-thor-blue">Encanamento</span> em Palhoça
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Oferecemos serviços completos de encanamento com encanadores profissionais 
+              Oferecemos serviá§os completos de encanamento com encanadores profissionais
               qualificados e equipamentos modernos para atender toda Palhoça.
             </p>
           </div>
@@ -204,7 +204,7 @@ const Encanador = () => {
             <Card className="hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2 border-0 shadow-md overflow-hidden">
               <div className="relative h-48 mb-4">
                 <img 
-                  src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png" 
+                  src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png"
                   alt="Desentupimentos em Palhoça"
                   className="w-full h-full object-cover"
                 />
@@ -218,7 +218,7 @@ const Encanador = () => {
                   </CardTitle>
                 </div>
                 <CardDescription className="text-gray-600 text-base leading-relaxed">
-                  Desentupimento de pias, ralos, vasos sanitários, caixas de gordura e esgoto. Utilizamos equipamentos modernos para resolver qualquer entupimento.
+                  Desentupimento de pias, ralos, vasos sanitá¡rios, caixas de gordura e esgoto. Utilizamos equipamentos modernos para resolver qualquer entupimento.
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -229,7 +229,7 @@ const Encanador = () => {
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Ralos e vasos sanitários
+                    Ralos e vasos sanitá¡rios
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
@@ -246,7 +246,7 @@ const Encanador = () => {
             <Card className="hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2 border-0 shadow-md overflow-hidden">
               <div className="relative h-48 mb-4">
                 <img 
-                  src="/imagens/encanador/37dbd6fd-60fe-46bf-8fba-c731672b2094.png" 
+                  src="/imagens/encanador/37dbd6fd-60fe-46bf-8fba-c731672b2094.png"
                   alt="Consertos de Vazamentos em Palhoça"
                   className="w-full h-full object-cover"
                 />
@@ -260,14 +260,14 @@ const Encanador = () => {
                   </CardTitle>
                 </div>
                 <CardDescription className="text-gray-600 text-base leading-relaxed">
-                  Detecção e reparo de vazamentos em tubulações, torneiras, chuveiros e registros. Serviço rápido para evitar desperdícios.
+                  Detecá§á£o e reparo de vazamentos em tubulaá§áµes, torneiras, chuveiros e registros. Serviá§o rá¡pido para evitar desperdá­cios.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2">
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Vazamentos em tubulações
+                    Vazamentos em tubulaá§áµes
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
@@ -275,11 +275,11 @@ const Encanador = () => {
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Registros e válvulas
+                    Registros e vá¡lvulas
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Detecção de vazamentos ocultos
+                    Detecá§á£o de vazamentos ocultos
                   </li>
                 </ul>
               </CardContent>
@@ -288,8 +288,8 @@ const Encanador = () => {
             <Card className="hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2 border-0 shadow-md overflow-hidden">
               <div className="relative h-48 mb-4">
                 <img 
-                  src="/imagens/encanador/4f53e09e-b181-4ab3-b37e-b178bb36d6a7.png" 
-                  alt="Instalação Hidráulica em Palhoça"
+                  src="/imagens/encanador/4f53e09e-b181-4ab3-b37e-b178bb36d6a7.png"
+                  alt="Instalaá§á£o Hidrá¡ulica em Palhoça"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-black bg-opacity-20"></div>
@@ -298,26 +298,26 @@ const Encanador = () => {
                 <div className="flex items-center gap-4 mb-4">
                   <Settings className="text-thor-blue" size={40} />
                   <CardTitle className="text-xl font-semibold text-gray-900">
-                    Instalação Hidráulica em Palhoça
+                    Instalaá§á£o Hidrá¡ulica em Palhoça
                   </CardTitle>
                 </div>
                 <CardDescription className="text-gray-600 text-base leading-relaxed">
-                  Instalação completa de sistemas hidráulicos, tubulações, conexões e acessórios para residências e empresas.
+                  Instalaá§á£o completa de sistemas hidrá¡ulicos, tubulaá§áµes, conexáµes e acessá³rios para residências e empresas.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2">
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Instalação de tubulações
+                    Instalaá§á£o de tubulaá§áµes
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Conexões hidráulicas
+                    Conexáµes hidrá¡ulicas
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Sistemas de água quente
+                    Sistemas de á¡gua quente
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
@@ -330,7 +330,7 @@ const Encanador = () => {
             <Card className="hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2 border-0 shadow-md overflow-hidden">
               <div className="relative h-48 mb-4">
                 <img 
-                  src="/imagens/encanador/c69c3910-1e08-4056-aa7b-6b946e0ae14f.png" 
+                  src="/imagens/encanador/c69c3910-1e08-4056-aa7b-6b946e0ae14f.png"
                   alt="Manutenção Predial"
                   className="w-full h-full object-cover"
                 />
@@ -344,7 +344,7 @@ const Encanador = () => {
                   </CardTitle>
                 </div>
                 <CardDescription className="text-gray-600 text-base leading-relaxed">
-                  Manutenção preventiva e corretiva em sistemas hidráulicos de condomínios, casas e estabelecimentos comerciais.
+                  Manutenção preventiva e corretiva em sistemas hidrá¡ulicos de condomá­nios, casas e estabelecimentos comerciais.
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -355,15 +355,15 @@ const Encanador = () => {
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Inspeção de sistemas
+                    Inspeá§á£o de sistemas
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Limpeza de caixas d'água
+                    Limpeza de caixas d'á¡gua
                   </li>
                   <li className="flex items-center gap-2 text-gray-700">
                     <div className="w-2 h-2 bg-thor-blue rounded-full"></div>
-                    Reformas hidráulicas em geral
+                    Reformas hidrá¡ulicas em geral
                   </li>
                 </ul>
               </CardContent>
@@ -375,32 +375,32 @@ const Encanador = () => {
             <h3 className="text-2xl font-bold text-center mb-8 font-poppins">
               Por que escolher os <span className="text-thor-blue">Encanadores Profissionais</span> do Grupo Thor?
             </h3>
-            
+
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div className="text-center">
                 <Clock className="text-thor-orange mx-auto mb-4" size={48} />
                 <h4 className="font-semibold text-lg mb-2">Atendimento 24 Horas</h4>
                 <p className="text-gray-600">
-                  Emergências não esperam! Atendemos 24h por dia, 7 dias por semana, 
+                  Emergências ná£o esperam! Atendemos 24h por dia, 7 dias por semana,
                   inclusive feriados e finais de semana.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <Shield className="text-thor-blue mx-auto mb-4" size={48} />
                 <h4 className="font-semibold text-lg mb-2">Garantia nos Serviços</h4>
                 <p className="text-gray-600">
-                  Todos os nossos serviços possuem garantia. Trabalhamos com 
-                  materiais de qualidade e mão de obra especializada.
+                  Todos os nossos serviá§os possuem garantia. Trabalhamos com 
+                  materiais de qualidade e má£o de obra especializada.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <Wrench className="text-thor-orange mx-auto mb-4" size={48} />
                 <h4 className="font-semibold text-lg mb-2">Equipamentos Modernos</h4>
                 <p className="text-gray-600">
-                  Utilizamos equipamentos de última geração para detectar e 
-                  solucionar problemas hidráulicos com precisão e agilidade.
+                  Utilizamos equipamentos de áºltima geraá§á£o para detectar e 
+                  solucionar problemas hidrá¡ulicos com precisá£o e agilidade.
                 </p>
               </div>
             </div>
@@ -426,17 +426,17 @@ const Encanador = () => {
               <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-6">
                 Sobre o <span className="text-thor-blue">Grupo Thor</span>
               </h2>
-              
+
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de encanamento 
-                em <strong>Palhoça</strong>, oferecendo soluções completas para 
-                residências, comércios e condomínios.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviá§os de encanamento
+                em <strong>Palhoça</strong>, oferecendo soluá§áµes completas para
+                residências, comá©rcios e condomá­nios.
               </p>
 
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Com anos de experiência no mercado, nossa equipe de <strong>encanadores profissionais</strong> 
-                está preparada para atender desde pequenos reparos até grandes projetos de instalação 
-                hidráulica, sempre com agilidade, qualidade e preços justos.
+                Com anos de experiência no mercado, nossa equipe de <strong>encanadores profissionais</strong>
+                está¡ preparada para atender desde pequenos reparos atá© grandes projetos de instalação
+                hidrá¡ulica, sempre com agilidade, qualidade e preá§os justos.
               </p>
 
               {/* Qualities */}
@@ -447,7 +447,7 @@ const Encanador = () => {
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600 flex-shrink-0" size={20} />
-                  <span className="text-gray-700">Atendimento rápido e eficiente</span>
+                  <span className="text-gray-700">Atendimento rá¡pido e eficiente</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600 flex-shrink-0" size={20} />
@@ -459,11 +459,11 @@ const Encanador = () => {
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600 flex-shrink-0" size={20} />
-                  <span className="text-gray-700">Garantia em todos os serviços</span>
+                  <span className="text-gray-700">Garantia em todos os serviá§os</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="text-green-600 flex-shrink-0" size={20} />
-                  <span className="text-gray-700">Preços justos e transparentes</span>
+                  <span className="text-gray-700">Preá§os justos e transparentes</span>
                 </div>
               </div>
 
@@ -473,7 +473,7 @@ const Encanador = () => {
                 <div>
                   <p className="font-semibold text-gray-900">Atendemos toda Palhoça</p>
                   <p className="text-gray-600 text-sm">
-                    Cobertura completa da cidade e região, com deslocamento rápido
+                    Cobertura completa da cidade e regiá£o, com deslocamento rá¡pido
                   </p>
                 </div>
               </div>
@@ -483,7 +483,7 @@ const Encanador = () => {
             <div>
               <div className="relative mb-8">
                 <img 
-                  src="/imagens/encanador/c69c3910-1e08-4056-aa7b-6b946e0ae14f.png" 
+                  src="/imagens/encanador/c69c3910-1e08-4056-aa7b-6b946e0ae14f.png"
                   alt="Equipe de encanadores profissionais do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[350px] object-cover rounded-2xl shadow-lg"
                 />
@@ -504,21 +504,21 @@ const Encanador = () => {
                     <Clock className="text-thor-orange" size={32} />
                   </div>
                   <p className="text-2xl font-bold text-gray-900 mb-1">24h</p>
-                  <p className="text-sm text-gray-600">Atendimento Diário</p>
+                  <p className="text-sm text-gray-600">Atendimento Diá¡rio</p>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow">
                   <div className="flex justify-center mb-3">
                     <Award className="text-thor-blue" size={32} />
                   </div>
                   <p className="text-2xl font-bold text-gray-900 mb-1">15</p>
-                  <p className="text-sm text-gray-600">Anos de Experiência</p>
+                  <p className="text-sm text-gray-600">Anos de Experiáªncia</p>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow">
                   <div className="flex justify-center mb-3">
                     <Star className="text-thor-orange" size={32} />
                   </div>
                   <p className="text-2xl font-bold text-gray-900 mb-1">4.9</p>
-                  <p className="text-sm text-gray-600">Avaliação Média</p>
+                  <p className="text-sm text-gray-600">Avaliaá§á£o Má©dia</p>
                 </div>
               </div>
             </div>
@@ -526,10 +526,10 @@ const Encanador = () => {
 
           {/* Mission */}
           <div className="mt-16 bg-gradient-to-r from-thor-blue to-blue-600 text-white rounded-2xl p-8 text-center">
-            <h3 className="text-2xl font-bold mb-4 font-poppins">Nossa Missão</h3>
+            <h3 className="text-2xl font-bold mb-4 font-poppins">Nossa Missá£o</h3>
             <p className="text-lg leading-relaxed max-w-3xl mx-auto">
-              Oferecer serviços de encanamento de excelência em Palhoça, 
-              com atendimento humanizado, soluções eficazes e preços acessíveis, 
+              Oferecer serviá§os de encanamento de exceláªncia em Palhoça,
+              com atendimento humanizado, soluá§áµes eficazes e preá§os acessá­veis,
               garantindo a satisfação total de nossos clientes.
             </p>
           </div>
@@ -544,7 +544,7 @@ const Encanador = () => {
               Nossos <span className="text-thor-orange">Trabalhos</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Veja alguns dos nossos projetos de hidráulica realizados
+              Veja alguns dos nossos projetos de hidrá¡ulica realizados
             </p>
           </div>
 
@@ -552,35 +552,35 @@ const Encanador = () => {
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png" 
-                  alt="Instalação hidráulica residencial"
+                  src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png"
+                  alt="Instalaá§á£o hidrá¡ulica residencial"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Instalação Hidráulica</h3>
-                <p className="text-gray-600 text-sm">Instalação completa de sistema hidráulico residencial</p>
+                <h3 className="text-lg font-semibold mb-2">Instalaá§á£o Hidrá¡ulica</h3>
+                <p className="text-gray-600 text-sm">Instalaá§á£o completa de sistema hidrá¡ulico residencial</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/encanador/37dbd6fd-60fe-46bf-8fba-c731672b2094.png" 
+                  src="/imagens/encanador/37dbd6fd-60fe-46bf-8fba-c731672b2094.png"
                   alt="Reparo de vazamento"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold mb-2">Reparo de Vazamento</h3>
-                <p className="text-gray-600 text-sm">Reparo e manutenção de vazamentos com qualidade</p>
+                <p className="text-gray-600 text-sm">Reparo e manutená§á£o de vazamentos com qualidade</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
-                <img 
-                  src="/imagens/encanador/4f53e09e-b181-4ab3-b37e-b178bb36d6a7.png" 
+                <img
+                  src="/imagens/encanador/4f53e09e-b181-4ab3-b37e-b178bb36d6a7.png"
                   alt="Desentupimento"
                   className="w-full h-[250px] object-cover"
                 />
@@ -602,7 +602,7 @@ const Encanador = () => {
               Entre em <span className="text-thor-blue">Contato</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Precisa de um encanador em Palhoça? Entre em contato conosco! 
+              Precisa de um encanador em Palhoça? Entre em contato conosco!
               Atendimento 24 horas para emergências.
             </p>
           </div>
@@ -619,12 +619,12 @@ const Encanador = () => {
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-2xl font-bold text-gray-900 mb-2">(47) 99669-2488</p>
+                    <p className="text-2xl font-bold text-gray-900 mb-2">(48) 99180-6902</p>
                     <p className="text-gray-600 mb-4">
-                      Ligue ou chame no WhatsApp para atendimento rápido
+                      Ligue ou chame no WhatsApp para atendimento rá¡pido
                     </p>
                     <div className="flex gap-3">
-                      <Button 
+                      <Button
                         onClick={handlePhoneClick}
                         variant="outline"
                         className="border-thor-blue text-thor-blue hover:bg-thor-blue hover:text-white"
@@ -647,7 +647,7 @@ const Encanador = () => {
                   <CardHeader className="pb-4">
                     <CardTitle className="flex items-center gap-3 text-lg">
                       <MapPin className="text-thor-orange" size={24} />
-                      Área de Atendimento
+                      área de Atendimento
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -655,8 +655,8 @@ const Encanador = () => {
                       Palhoça - SC
                     </p>
                     <p className="text-gray-600">
-                      Atendemos toda a cidade de Palhoça e região, 
-                      com deslocamento rápido para emergências.
+                      Atendemos toda a cidade de Palhoça e regiá£o,
+                      com deslocamento rá¡pido para emergências.
                     </p>
                   </CardContent>
                 </Card>
@@ -665,7 +665,7 @@ const Encanador = () => {
                   <CardHeader className="pb-4">
                     <CardTitle className="flex items-center gap-3 text-lg">
                       <Clock className="text-thor-blue" size={24} />
-                      Horário de Atendimento
+                      Horá¡rio de Atendimento
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -675,7 +675,7 @@ const Encanador = () => {
                         <span className="font-semibold">24 horas</span>
                       </div>
                       <div className="flex justify-between">
-                        <span className="text-gray-700">Sábados e Domingos:</span>
+                        <span className="text-gray-700">Sá¡bados e Domingos:</span>
                         <span className="font-semibold">24 horas</span>
                       </div>
                       <div className="flex justify-between">
@@ -685,7 +685,7 @@ const Encanador = () => {
                     </div>
                     <div className="mt-4 p-3 bg-red-50 rounded-lg">
                       <p className="text-red-800 font-semibold text-sm">
-                        🚨 Atendimento de emergência 24h todos os dias!
+                        ðŸš¨ Atendimento de emergência 24h todos os dias!
                       </p>
                     </div>
                   </CardContent>
@@ -700,11 +700,11 @@ const Encanador = () => {
                   Precisa de Atendimento Urgente?
                 </h3>
                 <p className="text-lg mb-6 opacity-90">
-                  Nossos encanadores profissionais estão prontos para atender você 
-                  em qualquer horário. Orçamento gratuito e sem compromisso!
+                  Nossos encanadores profissionais está£o prontos para atender vocáª
+                  em qualquer horá¡rio. Orçamento gratuito e sem compromisso!
                 </p>
                 <div className="space-y-4">
-                  <Button 
+                  <Button
                     onClick={handleWhatsAppClick}
                     className="w-full bg-green-600 hover:bg-green-700 text-white py-4 text-lg font-semibold"
                   >
@@ -716,7 +716,7 @@ const Encanador = () => {
                     className="w-full bg-white/10 border-2 border-white text-white hover:bg-white hover:text-thor-blue py-4 text-lg font-semibold backdrop-blur-sm"
                   >
                     <Phone className="mr-2" size={20} />
-                    Ligar: (47) 99669-2488
+                    Ligar: (48) 99180-6902
                   </Button>
                 </div>
               </div>
@@ -730,14 +730,14 @@ const Encanador = () => {
                 </CardHeader>
                 <CardContent>
                   <div className="grid grid-cols-2 gap-2 text-sm text-gray-700">
-                    <div>• Centro</div>
-                    <div>• Ponte do Imaruim</div>
-                    <div>• Guarda do Embaú</div>
-                    <div>• Caminho Novo</div>
-                    <div>• Barra do Imaruim</div>
-                    <div>• Pachecos</div>
-                    <div>• Enseada</div>
-                    <div>• Pagani</div>
+                    <div>â€¢ Centro</div>
+                    <div>â€¢ Kobrasol</div>
+                    <div>â€¢ Forquilhinhas</div>
+                    <div>â€¢ Barreiros</div>
+                    <div>â€¢ Roá§ado</div>
+                    <div>â€¢ Campinas</div>
+                    <div>â€¢ Praia Comprida</div>
+                    <div>â€¢ Picadas do Sul</div>
                   </div>
                   <p className="text-xs text-gray-500 mt-4">
                     E outros bairros de Palhoça
@@ -749,21 +749,21 @@ const Encanador = () => {
 
           {/* Emergency Banner */}
           <div className="mt-16 bg-red-600 text-white rounded-2xl p-8 text-center">
-            <h3 className="text-2xl font-bold mb-4">🚨 EMERGÊNCIA 24 HORAS</h3>
+            <h3 className="text-2xl font-bold mb-4">ðŸš¨ EMERGÊNCIA 24 HORAS</h3>
             <p className="text-lg mb-6">
-              Vazamentos, entupimentos graves ou qualquer problema hidráulico urgente? 
+              Vazamentos, entupimentos graves ou qualquer problema hidrá¡ulico urgente?
               <br className="hidden sm:block" />
               Ligamos e atendemos imediatamente!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
+              <Button
                 onClick={handlePhoneClick}
                 className="bg-white text-red-600 hover:bg-gray-100 px-8 py-4 text-lg font-bold"
               >
                 <Phone className="mr-2" size={20} />
-                LIGUE AGORA: (47) 99669-2488
+                LIGUE AGORA: (48) 99180-6902
               </Button>
-              <Button 
+              <Button
                 onClick={handleWhatsAppClick}
                 className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
               >
@@ -782,3 +782,4 @@ const Encanador = () => {
 };
 
 export default Encanador;
+

@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap, Hammer } from 'lucide-react';
+﻿import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap, Hammer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Header from '@/components/Header';
@@ -20,8 +20,8 @@ const PedreiroCentro = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Pedreiro no Centro de Palhoça - Grupo Thor"
-        description="Pedreiro profissional no Centro de Palhoça. Atendimento 24h para construção civil, reformas e acabamentos. Orçamento gratuito!"
-        keywords="pedreiro Centro Palhoça, pedreiro residencial Centro Palhoça, pedreiro comercial Centro Palhoça, construção civil Centro Palhoça"
+        description="Pedreiro profissional no Centro de Palhoça. Atendimento 24h para construçáo civil, reformas e acabamentos. Orçamento gratuito!"
+        keywords="pedreiro Centro Palhoça, pedreiro residencial Centro Palhoça, pedreiro comercial Centro Palhoça, construçáo civil Centro Palhoça"
       />
       <JSONLD />
 
@@ -38,7 +38,7 @@ const PedreiroCentro = () => {
               </h1>
               <p className="text-xl mb-8 leading-relaxed">
                 Serviços de pedreiro profissional no Centro de Palhoça. 
-                Atendimento 24 horas para construção civil, reformas e acabamentos.
+                Atendimento 24 horas para construçáo civil, reformas e acabamentos.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -78,7 +78,7 @@ const PedreiroCentro = () => {
             <div className="animate-slide-in">
               <div className="relative">
                 <img 
-                  src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (6).jpg" 
+                  src="/imagens/pedreiro/empresa-de-Reformas-Grupo Thor (6).jpg" 
                   alt="Pedreiro do Grupo Thor trabalhando no Centro de Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
@@ -111,12 +111,12 @@ const PedreiroCentro = () => {
               <div className="relative">
                 <img 
                   src="/imagens/pedreiro/20170315_092734.jpg" 
-                  alt="Construção civil no Centro"
+                  alt="Construçáo civil no Centro"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Construção Civil</h3>
+                <h3 className="text-lg font-semibold mb-2">Construçáo Civil</h3>
                 <p className="text-gray-600 text-sm">Construções residenciais e comerciais no Centro</p>
               </CardContent>
             </Card>
@@ -162,7 +162,7 @@ const PedreiroCentro = () => {
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de pedreiro no Centro de Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                Nossa equipe de profissionais trabalha com dedicaçáo e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">

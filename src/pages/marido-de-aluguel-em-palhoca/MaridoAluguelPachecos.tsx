@@ -1,4 +1,4 @@
-import Header from '@/components/Header';
+﻿import Header from '@/components/Header';
 import FooterMaridoAluguel from '@/components/FooterMaridoAluguel';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import SEO from '@/components/SEO';
@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 
 const MaridoAluguelPachecos = () => {
   const handleWhatsAppClick = () => {
-    const message = encodeURIComponent("Olá! Quero orçamento de marido de aluguel no Pachecos, Palhoça.");
+    const message = encodeURIComponent("Olá¡! Quero orçamento de marido de aluguel no Pachecos, Palhoça.");
     window.open(`https://wa.me/5548991806902?text=${message}`, '_blank');
   };
 
@@ -21,21 +21,21 @@ const MaridoAluguelPachecos = () => {
     {
       icon: <Wrench className="text-thor-orange" size={32} />,
       title: "Reparos Gerais",
-      description: "Reparos diversos em casa, apartamento e escritório com qualidade e rapidez garantidas.",
+      description: "Reparos diversos em casa, apartamento e escritá³rio com qualidade e rapidez garantidas.",
       features: [
-        "Reparos em móveis",
-        "Instalação de prateleiras",
-        "Montagem de móveis",
+        "Reparos em má³veis",
+        "instalaçáo de prateleiras",
+        "Montagem de má³veis",
         "Reparos em portas e janelas"
       ]
     },
     {
       icon: <Hammer className="text-thor-orange" size={32} />,
-      title: "Construção e Reforma",
-      description: "Serviços de construção e reforma com profissionais qualificados.",
+      title: "Construá§á£o e Reforma",
+      description: "serviços de construá§á£o e reforma com profissionais qualificados.",
       features: [
         "Pequenas reformas",
-        "Construção de muros",
+        "Construá§á£o de muros",
         "Reparos em estruturas",
         "Instalações diversas"
       ]
@@ -43,23 +43,23 @@ const MaridoAluguelPachecos = () => {
     {
       icon: <Settings className="text-thor-orange" size={32} />,
       title: "Instalações",
-      description: "Instalação de equipamentos e sistemas com garantia total.",
+      description: "instalaçáo de equipamentos e sistemas com garantia total.",
       features: [
-        "Instalação de equipamentos",
+        "instalaçáo de equipamentos",
         "Montagem de sistemas",
-        "Configuração de aparelhos",
-        "Instalações elétricas básicas"
+        "Configuraá§á£o de aparelhos",
+        "Instalações elá©tricas bá¡sicas"
       ]
     },
     {
       icon: <Home className="text-thor-orange" size={32} />,
-      title: "Manutenção Residencial",
-      description: "Manutenção completa para sua residência com profissionais especializados.",
+      title: "manutençáo Residencial",
+      description: "manutençáo completa para sua residência com profissionais especializados.",
       features: [
-        "Manutenção preventiva",
+        "manutençáo preventiva",
         "Reparos emergenciais",
-        "Manutenção de equipamentos",
-        "Serviços de limpeza pós-obra"
+        "manutençáo de equipamentos",
+        "serviços de limpeza pá³s-obra"
       ]
     }
   ];
@@ -68,7 +68,7 @@ const MaridoAluguelPachecos = () => {
     {
       icon: <Clock className="text-thor-orange" size={24} />,
       title: "Atendimento 24h",
-      description: "Disponibilidade total para emergências"
+      description: "Disponibilidade total para emergáªncias"
     },
     {
       icon: <Shield className="text-thor-orange" size={24} />,
@@ -82,8 +82,8 @@ const MaridoAluguelPachecos = () => {
     },
     {
       icon: <Users className="text-thor-orange" size={24} />,
-      title: "15 Anos de Experiência",
-      description: "Tradição e confiança em Palhoça"
+      title: "15 Anos de experiência",
+      description: "Tradiá§á£o e confianá§a em Palhoça"
     }
   ];
 
@@ -91,8 +91,8 @@ const MaridoAluguelPachecos = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Marido de Aluguel no Pachecos, Palhoça - Grupo Thor"
-        description="Serviços de marido de aluguel no Pachecos, Palhoça. Reparos, instalações, construção e manutenção residencial. Atendimento 24h com garantia total."
-        keywords="marido de aluguel Pachecos Palhoça, reparos Pachecos, instalações Pachecos, manutenção residencial Pachecos, construção Pachecos"
+        description="serviços de marido de aluguel no Pachecos, Palhoça. Reparos, Instalações, construá§á£o e manutençáo residencial. Atendimento 24h com garantia total."
+        keywords="marido de aluguel Pachecos Palhoça, reparos Pachecos, Instalações Pachecos, manutençáo residencial Pachecos, construá§á£o Pachecos"
       />
       <JSONLD />
 
@@ -107,8 +107,8 @@ const MaridoAluguelPachecos = () => {
               <span className="text-gray-200">no Pachecos</span>
             </h1>
             <p className="text-xl mb-8 text-gray-200">
-              Serviços completos de marido de aluguel no Pachecos, Palhoça. 
-              Reparos, instalações, construção e manutenção residencial com 15 anos de experiência.
+              serviços completos de marido de aluguel no Pachecos, Palhoça. 
+              Reparos, Instalações, construá§á£o e manutençáo residencial com 15 anos de experiência.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Button 
@@ -123,7 +123,7 @@ const MaridoAluguelPachecos = () => {
                 className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 text-lg font-semibold"
               >
                 <MessageCircle className="mr-2" size={20} />
-                WhatsApp Orçamento
+                WhatsApp orçamento
               </Button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -156,7 +156,7 @@ const MaridoAluguelPachecos = () => {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Serviços de Marido de Aluguel no Pachecos
+              serviços de Marido de Aluguel no Pachecos
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Oferecemos serviços completos de marido de aluguel no Pachecos, 
@@ -200,7 +200,7 @@ const MaridoAluguelPachecos = () => {
               Por que Escolher o Grupo Thor no Pachecos?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Somos referência em serviços de marido de aluguel no Pachecos, 
+              Somos referáªncia em serviços de marido de aluguel no Pachecos, 
               Palhoça, com qualidade comprovada e atendimento diferenciado.
             </p>
           </div>
@@ -210,9 +210,9 @@ const MaridoAluguelPachecos = () => {
               <div className="bg-thor-orange text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
                 <Star size={32} />
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">15 Anos de Experiência</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">15 Anos de experiência</h3>
               <p className="text-gray-600">
-                Tradição e confiança em serviços de marido de aluguel no Pachecos
+                Tradiá§á£o e confianá§a em serviços de marido de aluguel no Pachecos
               </p>
             </div>
             
@@ -232,7 +232,7 @@ const MaridoAluguelPachecos = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Atendimento 24h</h3>
               <p className="text-gray-600">
-                Disponibilidade total para emergências no Pachecos
+                Disponibilidade total para emergáªncias no Pachecos
               </p>
             </div>
             
@@ -264,14 +264,14 @@ const MaridoAluguelPachecos = () => {
               className="bg-thor-orange hover:bg-orange-600 text-white px-8 py-4 text-lg font-semibold"
             >
               <Phone className="mr-2" size={20} />
-              (47) 99669-2488
+              (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 text-lg font-semibold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WhatsApp Orçamento
+              WhatsApp orçamento
             </Button>
           </div>
         </div>

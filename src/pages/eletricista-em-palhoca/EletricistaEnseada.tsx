@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
+﻿import { Phone, MessageCircle, Clock, Users, Shield, CheckCircle, Wrench, Droplets, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Header from '@/components/Header';
@@ -9,7 +9,7 @@ import JSONLD from '@/components/JSONLD';
 
 const EletricistaEnseada = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de eletricista na Enseada, Palhoça.', '_blank');
+    window.open('https://wa.me/5548991806902?text=Olá¡! Quero orçamento de serviços de eletricista na Enseada, Palhoça.', '_blank');
   };
 
   const handlePhoneClick = () => {
@@ -20,8 +20,8 @@ const EletricistaEnseada = () => {
     <div className="min-h-screen bg-gray-50">
       <SEO 
         title="Eletricista na Enseada - Palhoça | Grupo Thor"
-        description="Eletricista profissional na Enseada, Palhoça. Atendimento 24h para emergências elétricas, instalações e manutenção. Orçamento gratuito!"
-        keywords="eletricista Enseada, eletricista Palhoça, instalação elétrica Enseada, emergência elétrica Palhoça"
+        description="Eletricista profissional na Enseada, Palhoça. Atendimento 24h para emergáªncias elá©tricas, Instalações e manutençáo. orçamento gratuito!"
+        keywords="eletricista Enseada, eletricista Palhoça, instalaçáo elá©trica Enseada, emergáªncia elá©trica Palhoça"
       />
       <JSONLD />
 
@@ -37,8 +37,8 @@ const EletricistaEnseada = () => {
                 Eletricista na <span className="text-thor-orange">Enseada</span>
               </h1>
               <p className="text-xl mb-8 leading-relaxed">
-                Serviços de eletricista profissional na Enseada, Palhoça. 
-                Atendimento 24 horas para emergências elétricas, instalações e manutenção.
+                serviços de eletricista profissional na Enseada, Palhoça. 
+                Atendimento 24 horas para emergáªncias elá©tricas, Instalações e manutençáo.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -47,14 +47,14 @@ const EletricistaEnseada = () => {
                   className="bg-thor-orange hover:bg-thor-orange/90 px-8 py-4 text-lg font-bold"
                 >
                   <Phone className="mr-2" size={20} />
-                  LIGAR AGORA: (47) 99669-2488
+                  LIGAR AGORA: (48) 99180-6902
                 </Button>
                 <Button 
                   onClick={handleWhatsAppClick}
                   className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
                 >
                   <MessageCircle className="mr-2" size={20} />
-                  WHATSAPP ORÇAMENTO
+                  WHATSAPP ORá‡AMENTO
                 </Button>
               </div>
 
@@ -99,7 +99,7 @@ const EletricistaEnseada = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold font-poppins text-gray-900 mb-4">
-              Serviços de <span className="text-thor-blue">Eletricista</span> na Enseada
+              serviços de <span className="text-thor-blue">Eletricista</span> na Enseada
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Atendemos todos os bairros da Enseada com serviços especializados de eletricista
@@ -111,13 +111,13 @@ const EletricistaEnseada = () => {
               <div className="relative">
                 <img 
                   src="/imagens/eletricista/eletricista - GrupoThor4.jpg" 
-                  alt="Instalação elétrica na Enseada"
+                  alt="instalaçáo elá©trica na Enseada"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Instalação Elétrica</h3>
-                <p className="text-gray-600 text-sm">Instalações elétricas completas na Enseada</p>
+                <h3 className="text-lg font-semibold mb-2">instalaçáo Elá©trica</h3>
+                <p className="text-gray-600 text-sm">Instalações elá©tricas completas na Enseada</p>
               </CardContent>
             </Card>
 
@@ -125,27 +125,27 @@ const EletricistaEnseada = () => {
               <div className="relative">
                 <img 
                   src="/imagens/eletricista/eletricista - GrupoThor6.jpg" 
-                  alt="Manutenção elétrica na Enseada"
+                  alt="manutençáo elá©trica na Enseada"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Manutenção Elétrica</h3>
-                <p className="text-gray-600 text-sm">Manutenção preventiva e corretiva na Enseada</p>
+                <h3 className="text-lg font-semibold mb-2">manutençáo Elá©trica</h3>
+                <p className="text-gray-600 text-sm">manutençáo preventiva e corretiva na Enseada</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (2).jpg" 
-                  alt="Emergências elétricas na Enseada"
+                  src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (2).jpg" 
+                  alt="Emergáªncias elá©tricas na Enseada"
                   className="w-full h-[250px] object-cover"
                 />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold mb-2">Emergências Elétricas</h3>
-                <p className="text-gray-600 text-sm">Atendimento 24h para emergências na Enseada</p>
+                <h3 className="text-lg font-semibold mb-2">Emergáªncias Elá©tricas</h3>
+                <p className="text-gray-600 text-sm">Atendimento 24h para emergáªncias na Enseada</p>
               </CardContent>
             </Card>
           </div>
@@ -161,8 +161,8 @@ const EletricistaEnseada = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span> na Enseada
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de eletricista na Enseada, Palhoça. 
-                Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
+                O <strong>Grupo Thor</strong> á© uma empresa especializada em serviços de eletricista na Enseada, Palhoça. 
+                Nossa equipe de profissionais trabalha com dedicaá§á£o e qualidade para entregar o melhor resultado.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -204,7 +204,7 @@ const EletricistaEnseada = () => {
 
             <div className="relative">
               <img 
-                src="/imagens/eletricista/Eletricista em Balneario Camboriu - Manutenção Rapida (3).JPG" 
+                src="/imagens/eletricista/Eletricista em Balneario Camboriu - manutençáo Rapida (3).JPG" 
                 alt="Eletricista Grupo Thor na Enseada"
                 className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
               />
@@ -216,9 +216,9 @@ const EletricistaEnseada = () => {
       {/* Emergency Section */}
       <section className="py-20 bg-red-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-3xl font-bold mb-4 font-poppins">🚨 EMERGÊNCIA ELÉTRICA NA ENSEADA?</h3>
+          <h3 className="text-3xl font-bold mb-4 font-poppins">ðŸš¨ EMERGáŠNCIA ELá‰TRICA NA ENSEADA?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Curto-circuito, falta de energia ou qualquer problema elétrico urgente na Enseada? 
+            Curto-circuito, falta de energia ou qualquer problema elá©trico urgente na Enseada? 
             <br className="hidden sm:block" />
             Ligamos e atendemos imediatamente!
           </p>
@@ -228,14 +228,14 @@ const EletricistaEnseada = () => {
               className="bg-white text-red-600 hover:bg-gray-100 px-8 py-4 text-lg font-bold"
             >
               <Phone className="mr-2" size={20} />
-              LIGUE AGORA: (47) 99669-2488
+              LIGUE AGORA: (48) 99180-6902
             </Button>
             <Button 
               onClick={handleWhatsAppClick}
               className="bg-green-600 hover:bg-green-700 px-8 py-4 text-lg font-bold"
             >
               <MessageCircle className="mr-2" size={20} />
-              WHATSAPP EMERGÊNCIA
+              WHATSAPP EMERGáŠNCIA
             </Button>
           </div>
         </div>
