@@ -1,10 +1,10 @@
 import { Phone, Mail, MapPin } from 'lucide-react';
 
 const FooterHome = () => {
-  const city = 'Palhoça';
+  const city = 'Grande Florianópolis';
   
   const handleWhatsAppClick = () => {
-    window.open(`https://wa.me/5548991806902?text=${encodeURIComponent(`Olá! Quero orçamento de serviços de manutenção em ${city}.`)}`, '_blank');
+    window.open(`https://wa.me/5548991806902?text=${encodeURIComponent(`Olá! Quero orçamento de serviços de manutenção na ${city}.`)}`, '_blank');
   };
 
   const handlePhoneClick = () => {
@@ -14,12 +14,12 @@ const FooterHome = () => {
   return (
     <footer className="bg-gray-900 text-white py-12 font-inter">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-[2fr_3fr] gap-8">
           {/* Company Info */}
-          <div className="md:col-span-2">
+          <div>
             <h3 className="text-xl font-bold mb-4 font-poppins">Grupo Thor</h3>
             <p className="text-gray-300 mb-4 leading-relaxed">
-              Empresa de manutenção em {city}. Encanador, eletricista, pedreiro, pintor, 
+              Empresa de manutenção na {city}. Encanador, eletricista, pedreiro, pintor, 
               telhados e marido de aluguel com qualidade, segurança e garantia. Atendimento 24 horas.
             </p>
             <div className="flex items-center gap-2 mb-2">
@@ -37,40 +37,80 @@ const FooterHome = () => {
           </div>
 
           {/* Services Links */}
-          <div className="text-center">
-            <h3 className="text-lg font-semibold mb-4 text-white">Nossos Serviços</h3>
-            <ul className="space-y-2">
-              <li>
-                <a href="/empresa-de-telhados-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
-                  Telhados em Palhoça
-                </a>
-              </li>
-              <li>
-                <a href="/encanador-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
-                  Encanador em Palhoça
-                </a>
-              </li>
-              <li>
-                <a href="/eletricista-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
-                  Eletricista em Palhoça
-                </a>
-              </li>
-              <li>
-                <a href="/pedreiro-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
-                  Pedreiro em Palhoça
-                </a>
-              </li>
-              <li>
-                <a href="/marido-de-aluguel-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
-                  Marido de Aluguel em Palhoça
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
-                  Pintor em Palhoça
-                </a>
-              </li>
-            </ul>
+          <div>
+            <h3 className="text-lg font-semibold mb-4 text-white text-center lg:text-left">Nossos Serviços</h3>
+            <div className="grid sm:grid-cols-2 gap-6 text-center lg:text-left">
+              <div>
+                <h4 className="text-sm uppercase tracking-wide text-gray-400 mb-3">Palhoça</h4>
+                <ul className="space-y-2">
+                  <li>
+                    <a href="/empresa-de-telhados-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
+                      Telhados em Palhoça
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/encanador-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
+                      Encanador em Palhoça
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/eletricista-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
+                      Eletricista em Palhoça
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/pedreiro-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
+                      Pedreiro em Palhoça
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/marido-de-aluguel-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
+                      Marido de Aluguel em Palhoça
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/pintor-em-palhoca" className="text-white hover:text-thor-orange transition-colors">
+                      Pintor em Palhoça
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 className="text-sm uppercase tracking-wide text-gray-400 mb-3">São José</h4>
+                <ul className="space-y-2">
+                  <li>
+                    <a href="/empresa-de-telhados-em-sao-jose-sc" className="text-white hover:text-thor-orange transition-colors">
+                      Telhados em São José
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/encanador-em-sao-jose-sc" className="text-white hover:text-thor-orange transition-colors">
+                      Encanador em São José
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/eletricista-em-sao-jose-sc" className="text-white hover:text-thor-orange transition-colors">
+                      Eletricista em São José
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/pedreiro-em-sao-jose-sc" className="text-white hover:text-thor-orange transition-colors">
+                      Pedreiro em São José
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/marido-de-aluguel-em-sao-jose-sc" className="text-white hover:text-thor-orange transition-colors">
+                      Marido de Aluguel em São José
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/pintor-em-sao-jose-sc" className="text-white hover:text-thor-orange transition-colors">
+                      Pintor em São José
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
 

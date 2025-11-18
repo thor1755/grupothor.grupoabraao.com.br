@@ -19,6 +19,7 @@ import TelhadosPraiaFora from "./pages/telhados-em-palhoca/TelhadosPraiaFora";
 import TelhadosPontal from "./pages/telhados-em-palhoca/TelhadosPontal";
 import TelhadosBelaVista from "./pages/telhados-em-palhoca/TelhadosBelaVista";
 import TelhadosPinheira from "./pages/telhados-em-palhoca/TelhadosPinheira";
+import TelhadosSaoJose from "./pages/telhados-em-sao-jose/TelhadosSaoJose";
 import Encanador from "./pages/encanador-em-palhoca/Encanador";
 import EncanadorCentro from "./pages/encanador-em-palhoca/EncanadorCentro";
 import EncanadorPonteImaruim from "./pages/encanador-em-palhoca/EncanadorPonteImaruim";
@@ -33,6 +34,7 @@ import EncanadorEnseada from "./pages/encanador-em-palhoca/EncanadorEnseada";
 import EncanadorPachecos from "./pages/encanador-em-palhoca/EncanadorPachecos";
 import EncanadorPagani from "./pages/encanador-em-palhoca/EncanadorPagani";
 import EncanadorPedraBranca from "./pages/encanador-em-palhoca/EncanadorPedraBranca";
+import EncanadorSaoJose from "./pages/encanador-em-sao-jose/EncanadorSaoJose";
 import Eletricista from "./pages/eletricista-em-palhoca/Eletricista";
 import EletricistaCentro from "./pages/eletricista-em-palhoca/EletricistaCentro";
 import EletricistaPonteImaruim from "./pages/eletricista-em-palhoca/EletricistaPonteImaruim";
@@ -47,6 +49,7 @@ import EletricistaPraiaFora from "./pages/eletricista-em-palhoca/EletricistaPrai
 import EletricistaPontal from "./pages/eletricista-em-palhoca/EletricistaPontal";
 import EletricistaBelaVista from "./pages/eletricista-em-palhoca/EletricistaBelaVista";
 import EletricistaPinheira from "./pages/eletricista-em-palhoca/EletricistaPinheira";
+import EletricistaSaoJose from "./pages/eletricista-em-sao-jose/EletricistaSaoJose";
 import Pedreiro from "./pages/pedreiro-em-palhoca/Pedreiro";
 import PedreiroCentro from "./pages/pedreiro-em-palhoca/PedreiroCentro";
 import PedreiroPonteImaruim from "./pages/pedreiro-em-palhoca/PedreiroPonteImaruim";
@@ -61,6 +64,7 @@ import PedreiroPraiaFora from "./pages/pedreiro-em-palhoca/PedreiroPraiaFora";
 import PedreiroPontal from "./pages/pedreiro-em-palhoca/PedreiroPontal";
 import PedreiroBelaVista from "./pages/pedreiro-em-palhoca/PedreiroBelaVista";
 import PedreiroPinheira from "./pages/pedreiro-em-palhoca/PedreiroPinheira";
+import PedreiroSaoJose from "./pages/pedreiro-em-sao-jose/PedreiroSaoJose";
 import MaridoAluguel from "./pages/marido-de-aluguel-em-palhoca/MaridoAluguel";
 import MaridoAluguelCentro from "./pages/marido-de-aluguel-em-palhoca/MaridoAluguelCentro";
 import MaridoAluguelPonteImaruim from "./pages/marido-de-aluguel-em-palhoca/MaridoAluguelPonteImaruim";
@@ -75,6 +79,7 @@ import MaridoAluguelPraiaFora from "./pages/marido-de-aluguel-em-palhoca/MaridoA
 import MaridoAluguelPontal from "./pages/marido-de-aluguel-em-palhoca/MaridoAluguelPontal";
 import MaridoAluguelBelaVista from "./pages/marido-de-aluguel-em-palhoca/MaridoAluguelBelaVista";
 import MaridoAluguelPinheira from "./pages/marido-de-aluguel-em-palhoca/MaridoAluguelPinheira";
+import MaridoAluguelSaoJose from "./pages/marido-de-aluguel-em-sao-jose/MaridoAluguelSaoJose";
 import Pintor from "./pages/pintor-em-palhoca/Pintor";
 import PintorCentro from "./pages/pintor-em-palhoca/PintorCentro";
 import PintorPonteImaruim from "./pages/pintor-em-palhoca/PintorPonteImaruim";
@@ -89,6 +94,7 @@ import PintorPraiaFora from "./pages/pintor-em-palhoca/PintorPraiaFora";
 import PintorPontal from "./pages/pintor-em-palhoca/PintorPontal";
 import PintorBelaVista from "./pages/pintor-em-palhoca/PintorBelaVista";
 import PintorPinheira from "./pages/pintor-em-palhoca/PintorPinheira";
+import PintorSaoJose from "./pages/pintor-em-sao-jose/PintorSaoJose";
 
 const queryClient = new QueryClient();
 
@@ -115,6 +121,7 @@ const App = () => (
             <Route path="/empresa-de-telhados-no-pontal-palhoca" element={<TelhadosPontal />} />
             <Route path="/empresa-de-telhados-na-bela-vista-palhoca" element={<TelhadosBelaVista />} />
             <Route path="/empresa-de-telhados-na-pinheira-palhoca" element={<TelhadosPinheira />} />
+            <Route path="/empresa-de-telhados-em-sao-jose-sc" element={<TelhadosSaoJose />} />
             <Route path="/encanador-em-palhoca" element={<Encanador />} />
             <Route path="/encanador-no-centro-de-palhoca" element={<EncanadorCentro />} />
             <Route path="/encanador-na-ponte-do-imaruim-palhoca" element={<EncanadorPonteImaruim />} />
@@ -129,6 +136,7 @@ const App = () => (
             <Route path="/encanador-no-pachecos-palhoca" element={<EncanadorPachecos />} />
             <Route path="/encanador-no-pagani-palhoca" element={<EncanadorPagani />} />
             <Route path="/encanador-na-pedra-branca-palhoca" element={<EncanadorPedraBranca />} />
+            <Route path="/encanador-em-sao-jose-sc" element={<EncanadorSaoJose />} />
             <Route path="/eletricista-em-palhoca" element={<Eletricista />} />
             <Route path="/eletricista-no-centro-de-palhoca" element={<EletricistaCentro />} />
             <Route path="/eletricista-na-ponte-do-imaruim-palhoca" element={<EletricistaPonteImaruim />} />
@@ -143,6 +151,7 @@ const App = () => (
             <Route path="/eletricista-no-pontal-palhoca" element={<EletricistaPontal />} />
             <Route path="/eletricista-na-bela-vista-palhoca" element={<EletricistaBelaVista />} />
             <Route path="/eletricista-na-pinheira-palhoca" element={<EletricistaPinheira />} />
+            <Route path="/eletricista-em-sao-jose-sc" element={<EletricistaSaoJose />} />
             <Route path="/pedreiro-em-palhoca" element={<Pedreiro />} />
             <Route path="/pedreiro-no-centro-de-palhoca" element={<PedreiroCentro />} />
             <Route path="/pedreiro-na-ponte-do-imaruim-palhoca" element={<PedreiroPonteImaruim />} />
@@ -157,6 +166,7 @@ const App = () => (
             <Route path="/pedreiro-no-pontal-palhoca" element={<PedreiroPontal />} />
             <Route path="/pedreiro-na-bela-vista-palhoca" element={<PedreiroBelaVista />} />
             <Route path="/pedreiro-na-pinheira-palhoca" element={<PedreiroPinheira />} />
+            <Route path="/pedreiro-em-sao-jose-sc" element={<PedreiroSaoJose />} />
             <Route path="/marido-de-aluguel-em-palhoca" element={<MaridoAluguel />} />
             <Route path="/marido-de-aluguel-no-centro-de-palhoca" element={<MaridoAluguelCentro />} />
             <Route path="/marido-de-aluguel-na-ponte-do-imaruim-palhoca" element={<MaridoAluguelPonteImaruim />} />
@@ -171,6 +181,7 @@ const App = () => (
             <Route path="/marido-de-aluguel-no-pontal-palhoca" element={<MaridoAluguelPontal />} />
             <Route path="/marido-de-aluguel-na-bela-vista-palhoca" element={<MaridoAluguelBelaVista />} />
             <Route path="/marido-de-aluguel-na-pinheira-palhoca" element={<MaridoAluguelPinheira />} />
+            <Route path="/marido-de-aluguel-em-sao-jose-sc" element={<MaridoAluguelSaoJose />} />
             <Route path="/pintor-em-palhoca" element={<Pintor />} />
             <Route path="/pintor-no-centro-de-palhoca" element={<PintorCentro />} />
             <Route path="/pintor-na-ponte-do-imaruim-palhoca" element={<PintorPonteImaruim />} />
@@ -185,6 +196,7 @@ const App = () => (
             <Route path="/pintor-no-pontal-palhoca" element={<PintorPontal />} />
             <Route path="/pintor-na-bela-vista-palhoca" element={<PintorBelaVista />} />
             <Route path="/pintor-na-pinheira-palhoca" element={<PintorPinheira />} />
+            <Route path="/pintor-em-sao-jose-sc" element={<PintorSaoJose />} />
             <Route path="*" element={<Home />} />
           </Routes>
         </BrowserRouter>

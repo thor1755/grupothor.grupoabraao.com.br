@@ -3,10 +3,13 @@ import { Menu, X, Phone, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useLocation } from 'react-router-dom';
 import { trackWhatsAppClick, detectServiceAndLocation } from '@/lib/gtm';
+import { getCityInfoFromPath } from '@/lib/utils';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
+  const cityInfo = getCityInfoFromPath(location.pathname);
+  const cityName = cityInfo.name;
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -18,7 +21,7 @@ const Header = () => {
 
   const getWhatsAppMessage = () => {
     const path = location.pathname;
-    const city = 'Palhoça';
+    const city = cityName;
     
     if (path.includes('eletricista')) {
       if (path.includes('centro')) {
@@ -199,7 +202,7 @@ const Header = () => {
           <div className="flex items-center gap-4">
             <div className="flex items-center gap-2">
               <MapPin size={16} />
-              <span>Palhoça - SC</span>
+              <span>{cityName} - SC</span>
             </div>
           </div>
           <div className="flex items-center gap-2">
@@ -214,11 +217,11 @@ const Header = () => {
         <div className="flex items-center">
           <img 
             src="/imagens/logo grupo thor.png" 
-            alt="Grupo Thor - Empresa de Manutenção em Palhoça"
+            alt={`Grupo Thor - Empresa de Manutenção em ${cityName}`}
             className="h-10 sm:h-12 w-auto"
           />
           <span className="text-xs sm:text-sm text-thor-gray ml-2 sm:ml-3 hidden xs:inline">
-            Manutenção em Palhoça
+            Manutenção em {cityName}
           </span>
         </div>
 
@@ -322,7 +325,7 @@ const Header = () => {
             <div className="border-t pt-3 mt-3 space-y-2">
               <div className="flex items-center gap-2 text-gray-600 px-2">
                 <MapPin size={16} />
-                <span className="text-sm">Palhoça - SC</span>
+              <span className="text-sm">{cityName} - SC</span>
               </div>
               <div className="flex items-center gap-2 text-gray-600 px-2">
                 <Phone size={16} />

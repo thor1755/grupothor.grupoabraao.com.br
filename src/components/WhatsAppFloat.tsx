@@ -1,15 +1,46 @@
 
 import { useLocation } from 'react-router-dom';
 import { trackWhatsAppClick, detectServiceAndLocation } from '@/lib/gtm';
+import { getCityInfoFromPath } from '@/lib/utils';
 
 const WhatsAppFloat = () => {
   const location = useLocation();
   
   const getWhatsAppMessage = () => {
     const path = location.pathname;
-    const city = 'Palhoça';
+    const { name: city } = getCityInfoFromPath(path);
     
-    if (path.includes('eletricista')) {
+    if (path.includes('encanador')) {
+      if (path.includes('centro')) {
+        return `Olá! Quero orçamento de encanador no Centro de ${city}.`;
+      } else if (path.includes('ponte-do-imaruim')) {
+        return `Olá! Quero orçamento de encanador na Ponte do Imaruim, ${city}.`;
+      } else if (path.includes('guarda-do-embau')) {
+        return `Olá! Quero orçamento de encanador na Guarda do Embaú, ${city}.`;
+      } else if (path.includes('caminho-novo')) {
+        return `Olá! Quero orçamento de encanador no Caminho Novo, ${city}.`;
+      } else if (path.includes('barra-do-imaruim')) {
+        return `Olá! Quero orçamento de encanador na Barra do Imaruim, ${city}.`;
+      } else if (path.includes('pachecos')) {
+        return `Olá! Quero orçamento de encanador no Pachecos, ${city}.`;
+      } else if (path.includes('enseada')) {
+        return `Olá! Quero orçamento de encanador na Enseada, ${city}.`;
+      } else if (path.includes('pagani')) {
+        return `Olá! Quero orçamento de encanador no Pagani, ${city}.`;
+      } else if (path.includes('pedra-branca')) {
+        return `Olá! Quero orçamento de encanador na Pedra Branca, ${city}.`;
+      } else if (path.includes('praia-de-fora')) {
+        return `Olá! Quero orçamento de encanador na Praia de Fora, ${city}.`;
+      } else if (path.includes('pontal')) {
+        return `Olá! Quero orçamento de encanador no Pontal, ${city}.`;
+      } else if (path.includes('bela-vista')) {
+        return `Olá! Quero orçamento de encanador na Bela Vista, ${city}.`;
+      } else if (path.includes('pinheira')) {
+        return `Olá! Quero orçamento de encanador na Pinheira, ${city}.`;
+      } else {
+        return `Olá! Quero orçamento de encanador em ${city}.`;
+      }
+    } else if (path.includes('eletricista')) {
       if (path.includes('centro')) {
         return `Olá! Quero orçamento de eletricista no Centro de ${city}.`;
       } else if (path.includes('ponte-do-imaruim')) {

@@ -1,13 +1,58 @@
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
+import { getCityInfoFromPath } from '@/lib/utils';
 
 const FooterPintor = () => {
   const location = useLocation();
-  const isPalhoca = location.pathname.includes('palhoca');
-  const city = 'Palhoça';
+  const cityInfo = getCityInfoFromPath(location.pathname);
+  const city = cityInfo.name;
+
   const handleWhatsAppClick = () => {
     window.open(`https://wa.me/5548991806902?text=${encodeURIComponent(`Olá! Quero orçamento de serviços de pintor em ${city}.`)}`, '_blank');
   };
+
+  const palhocaLinks = [
+    { label: 'Pintor em Palhoça', href: '/pintor-em-palhoca' },
+    { label: 'Centro', href: '/pintor-no-centro-de-palhoca' },
+    { label: 'Ponte do Imaruim', href: '/pintor-na-ponte-do-imaruim-palhoca' },
+    { label: 'Guarda do Embaú', href: '/pintor-na-guarda-do-embau-palhoca' },
+    { label: 'Caminho Novo', href: '/pintor-no-caminho-novo-palhoca' },
+    { label: 'Barra do Imaruim', href: '/pintor-na-barra-do-imaruim-palhoca' },
+    { label: 'Pachecos', href: '/pintor-no-pachecos-palhoca' },
+    { label: 'Enseada', href: '/pintor-na-enseada-palhoca' },
+    { label: 'Pagani', href: '/pintor-no-pagani-palhoca' },
+    { label: 'Pedra Branca', href: '/pintor-na-pedra-branca-palhoca' },
+    { label: 'Praia de Fora', href: '/pintor-na-praia-de-fora-palhoca' },
+    { label: 'Pontal', href: '/pintor-no-pontal-palhoca' },
+    { label: 'Bela Vista', href: '/pintor-na-bela-vista-palhoca' },
+    { label: 'Pinheira', href: '/pintor-na-pinheira-palhoca' },
+  ];
+
+  const saoJoseBaseUrl = '/pintor-em-sao-jose-sc';
+  const saoJoseLinks = [
+    { label: 'Pintor em São José', href: saoJoseBaseUrl },
+    { label: 'Campinas', href: `${saoJoseBaseUrl}?bairro=campinas` },
+    { label: 'Kobrasol', href: `${saoJoseBaseUrl}?bairro=kobrasol` },
+    { label: 'Barreiros', href: `${saoJoseBaseUrl}?bairro=barreiros` },
+    { label: 'Praia Comprida', href: `${saoJoseBaseUrl}?bairro=praia-comprida` },
+    { label: 'Serraria', href: `${saoJoseBaseUrl}?bairro=serraria` },
+    { label: 'Forquilhas', href: `${saoJoseBaseUrl}?bairro=forquilhas` },
+    { label: 'Forquilhinhas', href: `${saoJoseBaseUrl}?bairro=forquilhinhas` },
+    { label: 'Areias', href: `${saoJoseBaseUrl}?bairro=areias` },
+    { label: 'Roçado', href: `${saoJoseBaseUrl}?bairro=rocado` },
+    { label: 'Ipiranga', href: `${saoJoseBaseUrl}?bairro=ipiranga` },
+    { label: 'Picadas do Sul', href: `${saoJoseBaseUrl}?bairro=picadas-do-sul` },
+    { label: 'Colônia Santana', href: `${saoJoseBaseUrl}?bairro=colonia-santana` },
+    { label: 'Centro Histórico', href: `${saoJoseBaseUrl}?bairro=centro-historico` },
+  ];
+
+  const neighborhoodLinks = cityInfo.slug === 'sao-jose' ? saoJoseLinks : palhocaLinks;
+  const columnSize = Math.ceil(neighborhoodLinks.length / 3);
+  const columns = [
+    neighborhoodLinks.slice(0, columnSize),
+    neighborhoodLinks.slice(columnSize, columnSize * 2),
+    neighborhoodLinks.slice(columnSize * 2),
+  ];
 
   return (
     <footer className="bg-gray-900 text-white py-12">
@@ -34,96 +79,23 @@ const FooterPintor = () => {
             </div>
           </div>
 
-          {/* Sitelinks Coluna 1 */}
-          <div>
-            <h3 className="text-sm font-semibold mb-3 text-white">Pintor por Bairro</h3>
-            <ul className="space-y-1">
-              <li>
-                <a href="/pintor-em-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pintor em Palhoça
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-no-centro-de-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Centro
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-na-ponte-do-imaruim-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Ponte do Imaruim
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-na-guarda-do-embau-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Guarda do Embaú
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-no-caminho-novo-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Caminho Novo
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Sitelinks Coluna 2 */}
-          <div>
-            <h3 className="text-sm font-semibold mb-3 text-white">&nbsp;</h3>
-            <ul className="space-y-1">
-              <li>
-                <a href="/pintor-na-barra-do-imaruim-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Barra do Imaruim
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-no-pachecos-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pachecos
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-na-enseada-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Enseada
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-no-pagani-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pagani
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-na-pedra-branca-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pedra Branca
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Sitelinks Coluna 3 */}
-          <div>
-            <h3 className="text-sm font-semibold mb-3 text-white">&nbsp;</h3>
-            <ul className="space-y-1">
-              <li>
-                <a href="/pintor-na-praia-de-fora-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Praia de Fora
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-no-pontal-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pontal
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-na-bela-vista-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Bela Vista
-                </a>
-              </li>
-              <li>
-                <a href="/pintor-na-pinheira-palhoca" className="text-white hover:text-thor-orange transition-colors text-sm">
-                  Pinheira
-                </a>
-              </li>
-            </ul>
-          </div>
+          {/* Sitelinks Dinâmicos */}
+          {columns.map((column, columnIndex) => (
+            <div key={columnIndex}>
+              <h3 className="text-sm font-semibold mb-3 text-white">
+                {columnIndex === 0 ? 'Pintor por Bairro' : '\u00A0'}
+              </h3>
+              <ul className="space-y-1">
+                {column.map((link) => (
+                  <li key={link.label}>
+                    <a href={link.href} className="text-white hover:text-thor-orange transition-colors text-sm">
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
 
         {/* Contact Info */}
@@ -135,11 +107,11 @@ const FooterPintor = () => {
             </div>
             <div className="flex items-center justify-center md:justify-start">
               <Mail className="h-5 w-5 text-thor-orange mr-2" />
-              <span className="text-sm">contato@grupothor.com</span>
+              <span className="text-sm">contato@grupothor.com.br</span>
             </div>
             <div className="flex items-center justify-center md:justify-start">
               <MapPin className="h-5 w-5 text-thor-orange mr-2" />
-              <span className="text-sm">Palhoça - SC</span>
+              <span className="text-sm">{city} - SC</span>
             </div>
           </div>
         </div>
@@ -147,7 +119,7 @@ const FooterPintor = () => {
         {/* Copyright */}
         <div className="border-t border-gray-700 mt-8 pt-8 text-center">
           <p className="text-gray-400 text-sm mb-4">
-            © 2024 Grupo Thor. Todos os direitos reservados. | Pintor em Palhoça
+            © 2024 Grupo Thor. Todos os direitos reservados. | Pintor em {city}
           </p>
           <p className="text-gray-400 text-sm">
             Conheça também{' '}

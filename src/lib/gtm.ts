@@ -1,4 +1,5 @@
 // Utilitário para disparar eventos no Google Tag Manager
+import { getCityInfoFromPath } from './utils';
 
 declare global {
   interface Window {
@@ -27,7 +28,7 @@ export const detectServiceAndLocation = (
 ): { service: string; location: string } => {
   const path = pathname.toLowerCase();
   let service = 'manutencao';
-  let location = 'palhoca';
+  const { slug: location } = getCityInfoFromPath(path);
 
   if (path.includes('eletricista')) {
     service = 'eletricista';
@@ -42,9 +43,6 @@ export const detectServiceAndLocation = (
   } else if (path.includes('encanador')) {
     service = 'encanador';
   }
-
-  // Como o site é focado em Palhoça, mantemos a cidade padrão "palhoca"
-  // Caso no futuro haja múltiplas cidades, adicionar detecção aqui
 
   return { service, location };
 };

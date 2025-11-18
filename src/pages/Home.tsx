@@ -10,11 +10,11 @@ import { trackWhatsAppClick } from '@/lib/gtm';
 
 const Home = () => {
   const handleWhatsAppClick = () => {
-    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de manutenção em Palhoça.';
+    const whatsappUrl = 'https://wa.me/5548991806902?text=Olá! Quero orçamento de serviços de manutenção na Grande Florianópolis.';
     trackWhatsAppClick(whatsappUrl, {
       button_type: 'page_cta',
       service_type: 'manutencao',
-      location: 'palhoca',
+      location: 'grande-florianopolis',
       page_path: '/',
       page_type: 'home_page',
     });
@@ -120,9 +120,9 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-white">
       <SEO
-        title="Empresa de Manutenção em Palhoça - Grupo Thor"
-        description="Empresa de manutenção em Palhoça. Encanador, eletricista, pedreiro, pintor, telhados e marido de aluguel. 15 anos de experiência com qualidade garantida."
-        keywords="empresa manutenção palhoca, encanador palhoca, eletricista palhoca, pedreiro palhoca, pintor palhoca, telhados palhoca, marido aluguel palhoca"
+        title="Empresa de Manutenção na Grande Florianópolis - Grupo Thor"
+        description="Empresa de manutenção na Grande Florianópolis. Encanador, eletricista, pedreiro, pintor, telhados e marido de aluguel. 15 anos de experiência com qualidade garantida."
+        keywords="empresa manutenção grande florianopolis, encanador grande florianopolis, eletricista grande florianopolis, pedreiro grande florianopolis, pintor grande florianopolis, telhados grande florianopolis, marido aluguel grande florianopolis"
         canonicalUrl="/"
       />
       <JSONLD />
@@ -135,12 +135,12 @@ const Home = () => {
             {/* Content */}
             <div className="animate-fade-in">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-poppins text-gray-900 mb-6 leading-tight">
-                <span className="text-thor-blue">Empresa de Manutenção</span> em<br/>
-                Palhoça
+                <span className="text-thor-blue">Empresa de Manutenção</span> na<br/>
+                Grande Florianópolis
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Empresa de manutenção em Palhoça com 
+                <strong>Grupo Thor</strong> - Empresa de manutenção na Grande Florianópolis com 
                 <span className="text-thor-orange font-semibold"> atendimento 24 horas</span>. 
                 Encanador, eletricista, pedreiro, pintor, telhados e marido de aluguel com qualidade garantida.
               </p>
@@ -199,7 +199,7 @@ const Home = () => {
               <div className="relative">
                 <img 
                   src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (5).jpg" 
-                  alt="Empresa de manutenção do Grupo Thor trabalhando em Palhoça"
+                  alt="Empresa de manutenção do Grupo Thor trabalhando na Grande Florianópolis"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
@@ -297,7 +297,7 @@ const Home = () => {
                 Sobre o <span className="text-thor-orange">Grupo Thor</span>
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de manutenção em Palhoça. 
+                O <strong>Grupo Thor</strong> é uma empresa especializada em serviços de manutenção na Grande Florianópolis. 
                 Nossa equipe de profissionais trabalha com dedicação e qualidade para entregar o melhor resultado.
               </p>
               
@@ -331,7 +331,7 @@ const Home = () => {
               <div className="relative mb-8">
                 <img 
                   src="/imagens/pedreiro/Empresa-de-Reformas-Grupo Thor (13).jpg" 
-                  alt="Equipe de profissionais de manutenção do Grupo Thor trabalhando em Palhoça"
+                  alt="Equipe de profissionais de manutenção do Grupo Thor trabalhando na Grande Florianópolis"
                   className="w-full h-[350px] object-cover rounded-2xl shadow-lg"
                 />
                 <div className="absolute inset-0 bg-thor-orange bg-opacity-20 rounded-2xl"></div>
@@ -424,7 +424,7 @@ const Home = () => {
         <div className="container mx-auto px-4 text-center">
           <h3 className="text-3xl font-bold mb-4 font-poppins">🏠 PRECISA DE SERVIÇOS DE MANUTENÇÃO?</h3>
           <p className="text-xl mb-8 opacity-90">
-            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional em Palhoça.
+            Entre em contato conosco e receba um orçamento gratuito. Atendimento rápido e profissional na Grande Florianópolis.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
