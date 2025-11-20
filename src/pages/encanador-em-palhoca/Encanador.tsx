@@ -95,78 +95,76 @@ const Encanador = () => {
       <Header />
 
       {/* Hero Section */}
-      <section id="inicio" className="pt-20 md:pt-32 pb-20 bg-gradient-to-br from-blue-50 to-white font-inter">
+      <section id="inicio" className="pt-4 md:pt-20 pb-12 md:pb-20 bg-gradient-to-br from-blue-50 to-white font-inter">
         <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-8 items-center">
             {/* Content */}
             <div className="animate-fade-in">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-poppins text-gray-900 mb-6 leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold font-poppins text-gray-900 mb-3 md:mb-4 leading-tight">
                 <span className="text-thor-blue">Encanador</span> em<br/>
                 Palhoça
               </h1>
 
-              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Serviços de encanamento profissional com 
-                <span className="text-thor-orange font-semibold"> atendimento 24 horas</span>. 
-                Desentupimentos, consertos de vazamentos e instalações hidráulicas.
+              <p className="text-base md:text-lg text-gray-600 mb-4 md:mb-6 leading-relaxed">
+                <strong>Atendimento rápido 24h</strong> para vazamentos, entupimentos e instalações hidráulicas.
               </p>
 
-              {/* Features */}
-              <div className="grid sm:grid-cols-2 gap-4 mb-8">
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Atendimento 24h</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Orçamento gratuito</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Garantia nos serviços</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Encanadores qualificados</span>
-                </div>
-              </div>
-
-              {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4">
+              {/* CTA Buttons - Movidos para cima para aparecer na primeira dobra */}
+              <div className="flex flex-col sm:flex-row gap-3 mb-4 md:mb-6">
                 <Button 
                   onClick={handleWhatsAppClick}
-                  className="bg-green-600 hover:bg-green-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                  className="bg-green-600 hover:bg-green-700 text-white px-6 py-4 md:px-8 md:py-6 text-base md:text-lg font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 w-full sm:w-auto"
                 >
-                  <Phone className="mr-2" size={20} />
-                  Chamar no WhatsApp
+                  <MessageCircle className="mr-2" size={20} />
+                  Chamar no WhatsApp agora
                 </Button>
                 <Button 
                   onClick={handlePhoneClick}
                   variant="outline"
-                  className="border-2 border-thor-blue text-thor-blue hover:bg-thor-blue hover:text-white px-8 py-6 text-lg font-semibold rounded-full transition-all duration-300"
+                  className="border-2 border-thor-blue text-thor-blue hover:bg-thor-blue hover:text-white px-6 py-4 md:px-8 md:py-6 text-base md:text-lg font-bold rounded-full transition-all duration-300 w-full sm:w-auto"
                 >
                   <Phone className="mr-2" size={20} />
-                      (48) 99180-6902
+                  (48) 99180-6902
                 </Button>
               </div>
 
-              {/* Emergency banner */}
-              <div className="mt-8 bg-red-50 border border-red-200 rounded-lg p-4 flex items-center gap-3">
-                <Clock className="text-red-600" size={24} />
+              {/* Features - Reduzidas e mais compactas */}
+              <div className="grid grid-cols-2 gap-2 md:gap-3 mb-4 md:mb-6">
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">Atendimento 24h</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">Orçamento gratuito</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">Garantia</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">Profissionais</span>
+                </div>
+              </div>
+
+              {/* Emergency banner - Mais compacto */}
+              <div className="bg-red-50 border border-red-200 rounded-lg p-3 flex items-center gap-2">
+                <Clock className="text-red-600 flex-shrink-0" size={20} />
                 <div>
-                  <p className="text-red-800 font-semibold">Emergência?</p>
-                  <p className="text-red-600 text-sm">Atendemos 24 horas, inclusive finais de semana</p>
+                  <p className="text-red-800 font-semibold text-sm md:text-base">Emergência? Atendemos 24h todos os dias</p>
                 </div>
               </div>
             </div>
 
-            {/* Image */}
-            <div className="animate-slide-in">
+            {/* Image - Ocultada no mobile, visível apenas em desktop */}
+            <div className="hidden lg:block animate-slide-in">
               <div className="relative">
                 <img 
                   src="/imagens/encanador/2e9ce706-b149-4ea6-bceb-972d0b92508e.png" 
                   alt="Encanador profissional do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
+                  loading="lazy"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
                   <div className="text-center">

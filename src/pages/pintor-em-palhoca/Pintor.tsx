@@ -100,69 +100,68 @@ const Pintor = () => {
       <Header />
       
       {/* Hero Section */}
-      <section id="inicio" className="pt-20 md:pt-32 pb-20 bg-gradient-to-br from-blue-50 to-white font-inter">
+      <section id="inicio" className="pt-4 md:pt-20 pb-12 md:pb-20 bg-gradient-to-br from-blue-50 to-white font-inter">
         <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-8 items-center">
             {/* Content */}
             <div className="animate-fade-in">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-poppins text-gray-900 mb-6 leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold font-poppins text-gray-900 mb-3 md:mb-4 leading-tight">
                 <span className="text-thor-blue">Pintor</span> em<br/>
                 Palhoça
               </h1>
 
-              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                <strong>Grupo Thor</strong> - Serviços de pintura profissional em Palhoça com 
-                <span className="text-thor-orange font-semibold"> 15 anos de experiência</span>. 
-                Pintura residencial e comercial com qualidade garantida.
+              <p className="text-base md:text-lg text-gray-600 mb-4 md:mb-6 leading-relaxed">
+                <strong>15 anos de experiência</strong> em pintura residencial e comercial com qualidade garantida.
               </p>
 
-              {/* Features */}
-              <div className="grid sm:grid-cols-2 gap-4 mb-8">
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Orçamento gratuito</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Garantia nos serviços</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">Pintores qualificados</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="text-green-600" size={20} />
-                  <span className="text-gray-700">15 anos de experiência</span>
-                </div>
-              </div>
-
-              {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4">
+              {/* CTA Buttons - Movidos para cima para aparecer na primeira dobra */}
+              <div className="flex flex-col sm:flex-row gap-3 mb-4 md:mb-6">
                 <Button 
                   onClick={handleWhatsAppClick}
-                  className="bg-green-600 hover:bg-green-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                  className="bg-green-600 hover:bg-green-700 text-white px-6 py-4 md:px-8 md:py-6 text-base md:text-lg font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 w-full sm:w-auto"
                 >
-                  <Phone className="mr-2" size={20} />
-                  Chamar no WhatsApp
+                  <MessageCircle className="mr-2" size={20} />
+                  Chamar no WhatsApp agora
                 </Button>
                 <Button 
                   onClick={handleCallClick}
                   variant="outline"
-                  className="border-2 border-thor-blue text-thor-blue hover:bg-thor-blue hover:text-white px-8 py-6 text-lg font-semibold rounded-full transition-all duration-300"
+                  className="border-2 border-thor-blue text-thor-blue hover:bg-thor-blue hover:text-white px-6 py-4 md:px-8 md:py-6 text-base md:text-lg font-bold rounded-full transition-all duration-300 w-full sm:w-auto"
                 >
                   <Phone className="mr-2" size={20} />
                   (48) 99180-6902
                 </Button>
               </div>
+
+              {/* Features - Reduzidas e mais compactas */}
+              <div className="grid grid-cols-2 gap-2 md:gap-3 mb-4 md:mb-6">
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">Orçamento gratuito</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">Garantia</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">Profissionais</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="text-green-600 flex-shrink-0" size={18} />
+                  <span className="text-sm md:text-base text-gray-700">15 anos</span>
+                </div>
+              </div>
             </div>
 
-            {/* Image */}
-            <div className="animate-slide-in">
+            {/* Image - Ocultada no mobile, visível apenas em desktop */}
+            <div className="hidden lg:block animate-slide-in">
               <div className="relative">
                 <img 
                   src="/imagens/pintor/empresa-de-pintor.jpg" 
                   alt="Pintor profissional do Grupo Thor trabalhando em Palhoça"
                   className="w-full h-[400px] object-cover rounded-2xl shadow-2xl"
+                  loading="lazy"
                 />
                 <div className="absolute -top-6 -right-6 bg-thor-orange text-white p-4 rounded-xl shadow-lg">
                   <div className="text-center">
